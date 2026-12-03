@@ -1,0 +1,23 @@
+[19:59:32] Loading and auditing data
+[19:59:34] 283,726 rows after removing 1,081 duplicates
+[19:59:34] Fitting Prior-only baseline
+[19:59:34]   validation PR-AUC 0.001  ROC-AUC 0.500  (0.0s)
+[19:59:34] Fitting Logistic regression
+[19:59:34]   validation PR-AUC 0.615  ROC-AUC 0.971  (0.2s)
+[19:59:34] Fitting Logistic regression (class-weighted)
+[19:59:35]   validation PR-AUC 0.752  ROC-AUC 0.973  (0.2s)
+[19:59:35] Fitting Random forest
+[20:00:38]   validation PR-AUC 0.768  ROC-AUC 0.963  (63.5s)
+[20:00:38] Fitting Gradient boosting (config 1)
+[20:00:42]   validation PR-AUC 0.749  ROC-AUC 0.980  (3.4s)
+[20:00:42] Fitting Gradient boosting (config 2)
+[20:00:50]   validation PR-AUC 0.769  ROC-AUC 0.975  (8.1s)
+[20:00:50] Fitting Gradient boosting (config 3)
+[20:00:53]   validation PR-AUC 0.785  ROC-AUC 0.976  (2.9s)
+[20:00:53] Fitting Gradient boosting (config 4)
+[20:00:55]   validation PR-AUC 0.672  ROC-AUC 0.976  (1.1s)
+[20:00:55] Selected Gradient boosting (config 3)
+[20:00:55] Threshold 0.9009 (validation net savings $7,528)
+[20:00:55] Bootstrapping test metrics (1000 samples)
+[20:01:08] Explaining the model with SHAP
+[20:01:09] Done in 96.1s. Report: reports/metrics.json

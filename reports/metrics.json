@@ -1,0 +1,7189 @@
+{
+ "generated_at": "2026-12-03T01:59:34+00:00",
+ "assumptions": {
+  "review_cost": 5.0,
+  "tie_tolerance": 0.005
+ },
+ "audit": {
+  "rows": 284807,
+  "frauds": 492,
+  "fraud_rate": 0.001727485630620034,
+  "duplicate_rows": 1081,
+  "duplicate_frauds": 19,
+  "hours_covered": 47.99777777777778,
+  "fraud_amount_total": 60127.97
+ },
+ "clean_rows": 283726,
+ "split": [
+  {
+   "name": "Train",
+   "rows": 170235,
+   "frauds": 342,
+   "fraud_rate": 0.002008987575997885,
+   "start_hour": 0.0,
+   "end_hour": 33.44222222222222
+  },
+  {
+   "name": "Validation",
+   "rows": 56745,
+   "frauds": 57,
+   "fraud_rate": 0.0010044937879989425,
+   "start_hour": 33.4425,
+   "end_hour": 40.3425
+  },
+  {
+   "name": "Test",
+   "rows": 56746,
+   "frauds": 74,
+   "fraud_rate": 0.0013040566735981391,
+   "start_hour": 40.342777777777776,
+   "end_hour": 47.99777777777778
+  }
+ ],
+ "eda": {
+  "timeline": [
+   {
+    "hour": 0,
+    "transactions": 3931,
+    "frauds": 2
+   },
+   {
+    "hour": 1,
+    "transactions": 2213,
+    "frauds": 2
+   },
+   {
+    "hour": 2,
+    "transactions": 1573,
+    "frauds": 21
+   },
+   {
+    "hour": 3,
+    "transactions": 1818,
+    "frauds": 13
+   },
+   {
+    "hour": 4,
+    "transactions": 1082,
+    "frauds": 6
+   },
+   {
+    "hour": 5,
+    "transactions": 1679,
+    "frauds": 11
+   },
+   {
+    "hour": 6,
+    "transactions": 1822,
+    "frauds": 3
+   },
+   {
+    "hour": 7,
+    "transactions": 3366,
+    "frauds": 23
+   },
+   {
+    "hour": 8,
+    "transactions": 5148,
+    "frauds": 5
+   },
+   {
+    "hour": 9,
+    "transactions": 7841,
+    "frauds": 15
+   },
+   {
+    "hour": 10,
+    "transactions": 8246,
+    "frauds": 2
+   },
+   {
+    "hour": 11,
+    "transactions": 8474,
+    "frauds": 43
+   },
+   {
+    "hour": 12,
+    "transactions": 7703,
+    "frauds": 9
+   },
+   {
+    "hour": 13,
+    "transactions": 7565,
+    "frauds": 9
+   },
+   {
+    "hour": 14,
+    "transactions": 8012,
+    "frauds": 13
+   },
+   {
+    "hour": 15,
+    "transactions": 7807,
+    "frauds": 14
+   },
+   {
+    "hour": 16,
+    "transactions": 7770,
+    "frauds": 14
+   },
+   {
+    "hour": 17,
+    "transactions": 7874,
+    "frauds": 12
+   },
+   {
+    "hour": 18,
+    "transactions": 8548,
+    "frauds": 10
+   },
+   {
+    "hour": 19,
+    "transactions": 7945,
+    "frauds": 7
+   },
+   {
+    "hour": 20,
+    "transactions": 8946,
+    "frauds": 8
+   },
+   {
+    "hour": 21,
+    "transactions": 9875,
+    "frauds": 14
+   },
+   {
+    "hour": 22,
+    "transactions": 8943,
+    "frauds": 3
+   },
+   {
+    "hour": 23,
+    "transactions": 6055,
+    "frauds": 13
+   },
+   {
+    "hour": 24,
+    "transactions": 3716,
+    "frauds": 4
+   },
+   {
+    "hour": 25,
+    "transactions": 1995,
+    "frauds": 8
+   },
+   {
+    "hour": 26,
+    "transactions": 1735,
+    "frauds": 27
+   },
+   {
+    "hour": 27,
+    "transactions": 1669,
+    "frauds": 4
+   },
+   {
+    "hour": 28,
+    "transactions": 1122,
+    "frauds": 17
+   },
+   {
+    "hour": 29,
+    "transactions": 1309,
+    "frauds": 0
+   },
+   {
+    "hour": 30,
+    "transactions": 2260,
+    "frauds": 6
+   },
+   {
+    "hour": 31,
+    "transactions": 3867,
+    "frauds": 0
+   },
+   {
+    "hour": 32,
+    "transactions": 5084,
+    "frauds": 4
+   },
+   {
+    "hour": 33,
+    "transactions": 7926,
+    "frauds": 1
+   },
+   {
+    "hour": 34,
+    "transactions": 8302,
+    "frauds": 6
+   },
+   {
+    "hour": 35,
+    "transactions": 8307,
+    "frauds": 10
+   },
+   {
+    "hour": 36,
+    "transactions": 7675,
+    "frauds": 8
+   },
+   {
+    "hour": 37,
+    "transactions": 7758,
+    "frauds": 8
+   },
+   {
+    "hour": 38,
+    "transactions": 8508,
+    "frauds": 10
+   },
+   {
+    "hour": 39,
+    "transactions": 8567,
+    "frauds": 12
+   },
+   {
+    "hour": 40,
+    "transactions": 8626,
+    "frauds": 8
+   },
+   {
+    "hour": 41,
+    "transactions": 8256,
+    "frauds": 16
+   },
+   {
+    "hour": 42,
+    "transactions": 8411,
+    "frauds": 18
+   },
+   {
+    "hour": 43,
+    "transactions": 7621,
+    "frauds": 12
+   },
+   {
+    "hour": 44,
+    "transactions": 7759,
+    "frauds": 10
+   },
+   {
+    "hour": 45,
+    "transactions": 7754,
+    "frauds": 2
+   },
+   {
+    "hour": 46,
+    "transactions": 6435,
+    "frauds": 6
+   },
+   {
+    "hour": 47,
+    "transactions": 4828,
+    "frauds": 4
+   }
+  ],
+  "hour_of_day": [
+   {
+    "hour": 0,
+    "transactions": 7647,
+    "frauds": 6,
+    "fraud_rate": 0.0007846214201647705
+   },
+   {
+    "hour": 1,
+    "transactions": 4208,
+    "frauds": 10,
+    "fraud_rate": 0.002376425855513308
+   },
+   {
+    "hour": 2,
+    "transactions": 3308,
+    "frauds": 48,
+    "fraud_rate": 0.014510278113663845
+   },
+   {
+    "hour": 3,
+    "transactions": 3487,
+    "frauds": 17,
+    "fraud_rate": 0.004875250932033267
+   },
+   {
+    "hour": 4,
+    "transactions": 2204,
+    "frauds": 23,
+    "fraud_rate": 0.010435571687840291
+   },
+   {
+    "hour": 5,
+    "transactions": 2988,
+    "frauds": 11,
+    "fraud_rate": 0.003681392235609103
+   },
+   {
+    "hour": 6,
+    "transactions": 4082,
+    "frauds": 9,
+    "fraud_rate": 0.002204801567858893
+   },
+   {
+    "hour": 7,
+    "transactions": 7233,
+    "frauds": 23,
+    "fraud_rate": 0.0031798700400940136
+   },
+   {
+    "hour": 8,
+    "transactions": 10232,
+    "frauds": 9,
+    "fraud_rate": 0.0008795934323690383
+   },
+   {
+    "hour": 9,
+    "transactions": 15767,
+    "frauds": 16,
+    "fraud_rate": 0.0010147777002600367
+   },
+   {
+    "hour": 10,
+    "transactions": 16548,
+    "frauds": 8,
+    "fraud_rate": 0.00048344210780759005
+   },
+   {
+    "hour": 11,
+    "transactions": 16781,
+    "frauds": 53,
+    "fraud_rate": 0.003158333829926703
+   },
+   {
+    "hour": 12,
+    "transactions": 15378,
+    "frauds": 17,
+    "fraud_rate": 0.001105475354402393
+   },
+   {
+    "hour": 13,
+    "transactions": 15323,
+    "frauds": 17,
+    "fraud_rate": 0.001109443320498597
+   },
+   {
+    "hour": 14,
+    "transactions": 16520,
+    "frauds": 23,
+    "fraud_rate": 0.0013922518159806296
+   },
+   {
+    "hour": 15,
+    "transactions": 16374,
+    "frauds": 26,
+    "fraud_rate": 0.001587883229510199
+   },
+   {
+    "hour": 16,
+    "transactions": 16396,
+    "frauds": 22,
+    "fraud_rate": 0.001341790680653818
+   },
+   {
+    "hour": 17,
+    "transactions": 16130,
+    "frauds": 28,
+    "fraud_rate": 0.001735895846249225
+   },
+   {
+    "hour": 18,
+    "transactions": 16959,
+    "frauds": 28,
+    "fraud_rate": 0.001651040745326965
+   },
+   {
+    "hour": 19,
+    "transactions": 15566,
+    "frauds": 19,
+    "fraud_rate": 0.0012206090196582296
+   },
+   {
+    "hour": 20,
+    "transactions": 16705,
+    "frauds": 18,
+    "fraud_rate": 0.0010775217000897936
+   },
+   {
+    "hour": 21,
+    "transactions": 17629,
+    "frauds": 16,
+    "fraud_rate": 0.0009075954393329173
+   },
+   {
+    "hour": 22,
+    "transactions": 15378,
+    "frauds": 9,
+    "fraud_rate": 0.0005852516582130316
+   },
+   {
+    "hour": 23,
+    "transactions": 10883,
+    "frauds": 17,
+    "fraud_rate": 0.0015620692823669945
+   }
+  ],
+  "amount_bands": [
+   {
+    "band": "Under $1",
+    "legit_share": 0.05895436235450287,
+    "fraud_share": 0.13953488372093023,
+    "fraud_rate": 0.00393677303906949
+   },
+   {
+    "band": "$1-10",
+    "legit_share": 0.2822070728288844,
+    "fraud_share": 0.36363636363636365,
+    "fraud_rate": 0.0021471014130923253
+   },
+   {
+    "band": "$10-50",
+    "legit_share": 0.32438491384027707,
+    "fraud_share": 0.11416490486257928,
+    "fraud_rate": 0.0005873587347857772
+   },
+   {
+    "band": "$50-100",
+    "legit_share": 0.13268703244096267,
+    "fraud_share": 0.11839323467230443,
+    "fraud_rate": 0.001487778958554729
+   },
+   {
+    "band": "$100-500",
+    "legit_share": 0.16849247845565626,
+    "fraud_share": 0.19238900634249473,
+    "fraud_rate": 0.0019030888596105987
+   },
+   {
+    "band": "$500-1k",
+    "legit_share": 0.022488729157325783,
+    "fraud_share": 0.052854122621564484,
+    "fraud_rate": 0.003909304143862392
+   },
+   {
+    "band": "Over $1k",
+    "legit_share": 0.010785410922390937,
+    "fraud_share": 0.019027484143763214,
+    "fraud_rate": 0.00293733681462141
+   }
+  ],
+  "amount_stats": {
+   "legit_median": 22.0,
+   "fraud_median": 9.82,
+   "legit_mean": 88.41357475472458,
+   "fraud_mean": 123.87186046511628,
+   "fraud_max": 2125.87
+  },
+  "separation": [
+   {
+    "feature": "V14",
+    "ks": 0.8472121926897023
+   },
+   {
+    "feature": "V10",
+    "ks": 0.8239834855808625
+   },
+   {
+    "feature": "V12",
+    "ks": 0.792121171003297
+   },
+   {
+    "feature": "V11",
+    "ks": 0.7764221257528345
+   },
+   {
+    "feature": "V17",
+    "ks": 0.7759766441230657
+   },
+   {
+    "feature": "V4",
+    "ks": 0.7738598319003881
+   },
+   {
+    "feature": "V3",
+    "ks": 0.735379265029661
+   },
+   {
+    "feature": "V16",
+    "ks": 0.7318765960122888
+   },
+   {
+    "feature": "V7",
+    "ks": 0.7118356538341315
+   },
+   {
+    "feature": "V2",
+    "ks": 0.6579020169660966
+   },
+   {
+    "feature": "V9",
+    "ks": 0.5800352048208672
+   },
+   {
+    "feature": "V18",
+    "ks": 0.5676112859889831
+   }
+  ]
+ },
+ "comparison": [
+  {
+   "key": "baseline",
+   "name": "Prior-only baseline",
+   "short": "Baseline",
+   "complexity": 0,
+   "params": {},
+   "fit_seconds": 0.0,
+   "pr_auc": 0.0010044937879989425,
+   "roc_auc": 0.5,
+   "brier": 0.0010044937879989432
+  },
+  {
+   "key": "logistic",
+   "name": "Logistic regression",
+   "short": "Logistic",
+   "complexity": 1,
+   "params": {
+    "C": 0.1
+   },
+   "fit_seconds": 0.2,
+   "pr_auc": 0.6146595699702141,
+   "roc_auc": 0.9706927670573555,
+   "brier": 0.0005800033942650691
+  },
+  {
+   "key": "logistic_bal",
+   "name": "Logistic regression (class-weighted)",
+   "short": "Logistic (weighted)",
+   "complexity": 1,
+   "params": {
+    "C": 0.1,
+    "class_weight": "balanced"
+   },
+   "fit_seconds": 0.2,
+   "pr_auc": 0.7519640436185683,
+   "roc_auc": 0.9730816509945481,
+   "brier": 0.03808819530299974
+  },
+  {
+   "key": "forest",
+   "name": "Random forest",
+   "short": "Random forest",
+   "complexity": 2,
+   "params": {
+    "n_estimators": 300,
+    "min_samples_leaf": 2,
+    "max_features": "sqrt"
+   },
+   "fit_seconds": 63.5,
+   "pr_auc": 0.7683957518094223,
+   "roc_auc": 0.9631965179672296,
+   "brier": 0.00036826046152472103
+  },
+  {
+   "key": "gbm_3",
+   "name": "Gradient boosting (config 3)",
+   "short": "Gradient boosting",
+   "complexity": 3,
+   "params": {
+    "max_iter": 300,
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 15,
+    "l2_regularization": 1.0,
+    "class_weight": {
+     "0": 1,
+     "1": 22.3
+    }
+   },
+   "fit_seconds": 2.9,
+   "pr_auc": 0.7854235523759671,
+   "roc_auc": 0.9756531287292463,
+   "brier": 0.0004239191428284198
+  }
+ ],
+ "search": [
+  {
+   "key": "baseline",
+   "name": "Prior-only baseline",
+   "short": "Baseline",
+   "complexity": 0,
+   "params": {},
+   "fit_seconds": 0.0,
+   "pr_auc": 0.0010044937879989425,
+   "roc_auc": 0.5,
+   "brier": 0.0010044937879989432
+  },
+  {
+   "key": "logistic",
+   "name": "Logistic regression",
+   "short": "Logistic",
+   "complexity": 1,
+   "params": {
+    "C": 0.1
+   },
+   "fit_seconds": 0.2,
+   "pr_auc": 0.6146595699702141,
+   "roc_auc": 0.9706927670573555,
+   "brier": 0.0005800033942650691
+  },
+  {
+   "key": "logistic_bal",
+   "name": "Logistic regression (class-weighted)",
+   "short": "Logistic (weighted)",
+   "complexity": 1,
+   "params": {
+    "C": 0.1,
+    "class_weight": "balanced"
+   },
+   "fit_seconds": 0.2,
+   "pr_auc": 0.7519640436185683,
+   "roc_auc": 0.9730816509945481,
+   "brier": 0.03808819530299974
+  },
+  {
+   "key": "forest",
+   "name": "Random forest",
+   "short": "Random forest",
+   "complexity": 2,
+   "params": {
+    "n_estimators": 300,
+    "min_samples_leaf": 2,
+    "max_features": "sqrt"
+   },
+   "fit_seconds": 63.5,
+   "pr_auc": 0.7683957518094223,
+   "roc_auc": 0.9631965179672296,
+   "brier": 0.00036826046152472103
+  },
+  {
+   "key": "gbm_1",
+   "name": "Gradient boosting (config 1)",
+   "short": "Gradient boosting",
+   "complexity": 3,
+   "params": {
+    "max_iter": 300,
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 15,
+    "l2_regularization": 1.0
+   },
+   "fit_seconds": 3.4,
+   "pr_auc": 0.7490863580919354,
+   "roc_auc": 0.9797698451604597,
+   "brier": 0.0004072101114691969
+  },
+  {
+   "key": "gbm_2",
+   "name": "Gradient boosting (config 2)",
+   "short": "Gradient boosting",
+   "complexity": 3,
+   "params": {
+    "max_iter": 500,
+    "learning_rate": 0.03,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 40,
+    "l2_regularization": 1.0
+   },
+   "fit_seconds": 8.1,
+   "pr_auc": 0.7692271029991252,
+   "roc_auc": 0.9749233725012503,
+   "brier": 0.0003705528658372842
+  },
+  {
+   "key": "gbm_3",
+   "name": "Gradient boosting (config 3)",
+   "short": "Gradient boosting",
+   "complexity": 3,
+   "params": {
+    "max_iter": 300,
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 15,
+    "l2_regularization": 1.0,
+    "class_weight": {
+     "0": 1,
+     "1": 22.3
+    }
+   },
+   "fit_seconds": 2.9,
+   "pr_auc": 0.7854235523759671,
+   "roc_auc": 0.9756531287292463,
+   "brier": 0.0004239191428284198
+  },
+  {
+   "key": "gbm_4",
+   "name": "Gradient boosting (config 4)",
+   "short": "Gradient boosting",
+   "complexity": 3,
+   "params": {
+    "max_iter": 200,
+    "learning_rate": 0.1,
+    "max_depth": 3,
+    "l2_regularization": 0.5
+   },
+   "fit_seconds": 1.1,
+   "pr_auc": 0.6716895442918516,
+   "roc_auc": 0.976123539868582,
+   "brier": 0.0005044681613170736
+  }
+ ],
+ "selected": {
+  "key": "gbm_3",
+  "name": "Gradient boosting (config 3)",
+  "short": "Gradient boosting",
+  "params": {
+   "max_iter": 300,
+   "learning_rate": 0.05,
+   "max_leaf_nodes": 15,
+   "l2_regularization": 1.0,
+   "class_weight": {
+    "0": 1,
+    "1": 22.3
+   }
+  }
+ },
+ "threshold": {
+  "value": 0.9009252049020053,
+  "chosen_on": "validation",
+  "validation": {
+   "threshold": 0.9009252049020053,
+   "tp": 42,
+   "fp": 2,
+   "fn": 15,
+   "tn": 56686,
+   "precision": 0.9545454545454546,
+   "recall": 0.7368421052631579,
+   "alerts": 44,
+   "amount_caught": 7747.93,
+   "amount_missed": 4483.160000000001,
+   "net_savings": 7527.93
+  },
+  "validation_default_0_5": {
+   "threshold": 0.5,
+   "tp": 44,
+   "fp": 16,
+   "fn": 13,
+   "tn": 56672,
+   "precision": 0.7333333333333333,
+   "recall": 0.7719298245614035,
+   "alerts": 60,
+   "amount_caught": 7757.0,
+   "amount_missed": 4474.09
+  }
+ },
+ "test": {
+  "rows": 56746,
+  "frauds": 74,
+  "fraud_amount": 7727.67,
+  "metrics": {
+   "pr_auc": 0.7916762670453237,
+   "roc_auc": 0.9808311364017885,
+   "brier": 0.0005023180105567088
+  },
+  "ci95": {
+   "pr_auc": [
+    0.7100762314442348,
+    0.8727060160055513
+   ],
+   "roc_auc": [
+    0.9677060995629978,
+    0.9930008095493876
+   ],
+   "recall": [
+    0.6309478021978022,
+    0.8286317907444668
+   ],
+   "precision": [
+    0.8059189347380743,
+    0.9565217391304348
+   ],
+   "amount_caught_share": [
+    0.34947300106448703,
+    0.9266567592529892
+   ]
+  },
+  "at_threshold": {
+   "threshold": 0.9009252049020053,
+   "tp": 54,
+   "fp": 7,
+   "fn": 20,
+   "tn": 56665,
+   "precision": 0.8852459016393442,
+   "recall": 0.7297297297297297,
+   "alerts": 61,
+   "amount_caught": 5048.740000000001,
+   "amount_missed": 2678.93,
+   "net_savings": 4743.740000000001
+  },
+  "at_default_0_5": {
+   "threshold": 0.5,
+   "tp": 56,
+   "fp": 14,
+   "fn": 18,
+   "tn": 56658,
+   "precision": 0.8,
+   "recall": 0.7567567567567568,
+   "alerts": 70,
+   "amount_caught": 5089.4,
+   "amount_missed": 2638.27
+  },
+  "amount_rule": {
+   "alerts": 61,
+   "frauds_caught": 0
+  },
+  "capture": [
+   {
+    "share": 0.001,
+    "reviewed": 57,
+    "frauds": 52,
+    "fraud_share": 0.7027027027027027
+   },
+   {
+    "share": 0.0025,
+    "reviewed": 142,
+    "frauds": 60,
+    "fraud_share": 0.8108108108108109
+   },
+   {
+    "share": 0.005,
+    "reviewed": 284,
+    "frauds": 61,
+    "fraud_share": 0.8243243243243243
+   },
+   {
+    "share": 0.01,
+    "reviewed": 567,
+    "frauds": 63,
+    "fraud_share": 0.8513513513513513
+   },
+   {
+    "share": 0.02,
+    "reviewed": 1135,
+    "frauds": 65,
+    "fraud_share": 0.8783783783783784
+   }
+  ],
+  "sweep": [
+   {
+    "threshold": 0.00012339457598623172,
+    "tp": 71,
+    "fp": 11241,
+    "fn": 3,
+    "tn": 45431,
+    "precision": 0.006276520509193776,
+    "recall": 0.9594594594594594,
+    "alerts": 11312,
+    "amount_caught": 6629.679999999999,
+    "amount_missed": 1097.99
+   },
+   {
+    "threshold": 0.00013818314078204192,
+    "tp": 71,
+    "fp": 10352,
+    "fn": 3,
+    "tn": 46320,
+    "precision": 0.00681185839009882,
+    "recall": 0.9594594594594594,
+    "alerts": 10423,
+    "amount_caught": 6629.679999999999,
+    "amount_missed": 1097.99
+   },
+   {
+    "threshold": 0.0001547438077960395,
+    "tp": 71,
+    "fp": 9510,
+    "fn": 3,
+    "tn": 47162,
+    "precision": 0.007410499947813381,
+    "recall": 0.9594594594594594,
+    "alerts": 9581,
+    "amount_caught": 6629.679999999999,
+    "amount_missed": 1097.99
+   },
+   {
+    "threshold": 0.00017328885697397611,
+    "tp": 70,
+    "fp": 8735,
+    "fn": 4,
+    "tn": 47937,
+    "precision": 0.007950028392958546,
+    "recall": 0.9459459459459459,
+    "alerts": 8805,
+    "amount_caught": 6627.21,
+    "amount_missed": 1100.46
+   },
+   {
+    "threshold": 0.00019405597955227168,
+    "tp": 70,
+    "fp": 8036,
+    "fn": 4,
+    "tn": 48636,
+    "precision": 0.008635578583765112,
+    "recall": 0.9459459459459459,
+    "alerts": 8106,
+    "amount_caught": 6627.21,
+    "amount_missed": 1100.46
+   },
+   {
+    "threshold": 0.00021731131545762257,
+    "tp": 69,
+    "fp": 7393,
+    "fn": 5,
+    "tn": 49279,
+    "precision": 0.009246850710265344,
+    "recall": 0.9324324324324325,
+    "alerts": 7462,
+    "amount_caught": 6440.1,
+    "amount_missed": 1287.5700000000002
+   },
+   {
+    "threshold": 0.0002433528526228371,
+    "tp": 68,
+    "fp": 6741,
+    "fn": 6,
+    "tn": 49931,
+    "precision": 0.009986782200029373,
+    "recall": 0.918918918918919,
+    "alerts": 6809,
+    "amount_caught": 6420.150000000001,
+    "amount_missed": 1307.5200000000002
+   },
+   {
+    "threshold": 0.0002725142310518484,
+    "tp": 68,
+    "fp": 6115,
+    "fn": 6,
+    "tn": 50557,
+    "precision": 0.010997897460779556,
+    "recall": 0.918918918918919,
+    "alerts": 6183,
+    "amount_caught": 6420.150000000001,
+    "amount_missed": 1307.5200000000002
+   },
+   {
+    "threshold": 0.0003051689994621437,
+    "tp": 68,
+    "fp": 5596,
+    "fn": 6,
+    "tn": 51076,
+    "precision": 0.012005649717514125,
+    "recall": 0.918918918918919,
+    "alerts": 5664,
+    "amount_caught": 6420.150000000001,
+    "amount_missed": 1307.5200000000002
+   },
+   {
+    "threshold": 0.0003417353778917215,
+    "tp": 68,
+    "fp": 5095,
+    "fn": 6,
+    "tn": 51577,
+    "precision": 0.013170637226418749,
+    "recall": 0.918918918918919,
+    "alerts": 5163,
+    "amount_caught": 6420.150000000001,
+    "amount_missed": 1307.5200000000002
+   },
+   {
+    "threshold": 0.0003826815858388868,
+    "tp": 68,
+    "fp": 4640,
+    "fn": 6,
+    "tn": 52032,
+    "precision": 0.014443500424808835,
+    "recall": 0.918918918918919,
+    "alerts": 4708,
+    "amount_caught": 6420.150000000001,
+    "amount_missed": 1307.5200000000002
+   },
+   {
+    "threshold": 0.0004285318023701557,
+    "tp": 68,
+    "fp": 4233,
+    "fn": 6,
+    "tn": 52439,
+    "precision": 0.015810276679841896,
+    "recall": 0.918918918918919,
+    "alerts": 4301,
+    "amount_caught": 6420.150000000001,
+    "amount_missed": 1307.5200000000002
+   },
+   {
+    "threshold": 0.00047987283225259237,
+    "tp": 67,
+    "fp": 3899,
+    "fn": 7,
+    "tn": 52773,
+    "precision": 0.016893595562279373,
+    "recall": 0.9054054054054054,
+    "alerts": 3966,
+    "amount_caught": 6412.56,
+    "amount_missed": 1315.1100000000001
+   },
+   {
+    "threshold": 0.0005373615606150703,
+    "tp": 67,
+    "fp": 3546,
+    "fn": 7,
+    "tn": 53126,
+    "precision": 0.018544146138942705,
+    "recall": 0.9054054054054054,
+    "alerts": 3613,
+    "amount_caught": 6412.56,
+    "amount_missed": 1315.1100000000001
+   },
+   {
+    "threshold": 0.0006017332879955972,
+    "tp": 67,
+    "fp": 3253,
+    "fn": 7,
+    "tn": 53419,
+    "precision": 0.020180722891566263,
+    "recall": 0.9054054054054054,
+    "alerts": 3320,
+    "amount_caught": 6412.56,
+    "amount_missed": 1315.1100000000001
+   },
+   {
+    "threshold": 0.0006738110479702923,
+    "tp": 67,
+    "fp": 2946,
+    "fn": 7,
+    "tn": 53726,
+    "precision": 0.02223697311649519,
+    "recall": 0.9054054054054054,
+    "alerts": 3013,
+    "amount_caught": 6412.56,
+    "amount_missed": 1315.1100000000001
+   },
+   {
+    "threshold": 0.0007545160209680014,
+    "tp": 67,
+    "fp": 2664,
+    "fn": 7,
+    "tn": 54008,
+    "precision": 0.024533138044672283,
+    "recall": 0.9054054054054054,
+    "alerts": 2731,
+    "amount_caught": 6412.56,
+    "amount_missed": 1315.1100000000001
+   },
+   {
+    "threshold": 0.0008448791704387949,
+    "tp": 67,
+    "fp": 2429,
+    "fn": 7,
+    "tn": 54243,
+    "precision": 0.026842948717948716,
+    "recall": 0.9054054054054054,
+    "alerts": 2496,
+    "amount_caught": 6412.56,
+    "amount_missed": 1315.1100000000001
+   },
+   {
+    "threshold": 0.0009460542413503265,
+    "tp": 66,
+    "fp": 2204,
+    "fn": 8,
+    "tn": 54468,
+    "precision": 0.02907488986784141,
+    "recall": 0.8918918918918919,
+    "alerts": 2270,
+    "amount_caught": 6370.030000000001,
+    "amount_missed": 1357.64
+   },
+   {
+    "threshold": 0.0010593322761160325,
+    "tp": 66,
+    "fp": 2005,
+    "fn": 8,
+    "tn": 54667,
+    "precision": 0.0318686624818928,
+    "recall": 0.8918918918918919,
+    "alerts": 2071,
+    "amount_caught": 6370.030000000001,
+    "amount_missed": 1357.64
+   },
+   {
+    "threshold": 0.0011861578195898356,
+    "tp": 66,
+    "fp": 1813,
+    "fn": 8,
+    "tn": 54859,
+    "precision": 0.03512506652474721,
+    "recall": 0.8918918918918919,
+    "alerts": 1879,
+    "amount_caught": 6370.030000000001,
+    "amount_missed": 1357.64
+   },
+   {
+    "threshold": 0.0013281470027587392,
+    "tp": 66,
+    "fp": 1635,
+    "fn": 8,
+    "tn": 55037,
+    "precision": 0.03880070546737213,
+    "recall": 0.8918918918918919,
+    "alerts": 1701,
+    "amount_caught": 6370.030000000001,
+    "amount_missed": 1357.64
+   },
+   {
+    "threshold": 0.0014871077142755177,
+    "tp": 66,
+    "fp": 1471,
+    "fn": 8,
+    "tn": 55201,
+    "precision": 0.04294079375406636,
+    "recall": 0.8918918918918919,
+    "alerts": 1537,
+    "amount_caught": 6370.030000000001,
+    "amount_missed": 1357.64
+   },
+   {
+    "threshold": 0.0016650620900213419,
+    "tp": 66,
+    "fp": 1328,
+    "fn": 8,
+    "tn": 55344,
+    "precision": 0.047345767575322814,
+    "recall": 0.8918918918918919,
+    "alerts": 1394,
+    "amount_caught": 6370.030000000001,
+    "amount_missed": 1357.64
+   },
+   {
+    "threshold": 0.0018642715734594984,
+    "tp": 65,
+    "fp": 1183,
+    "fn": 9,
+    "tn": 55489,
+    "precision": 0.052083333333333336,
+    "recall": 0.8783783783783784,
+    "alerts": 1248,
+    "amount_caught": 6012.08,
+    "amount_missed": 1715.59
+   },
+   {
+    "threshold": 0.0020872648235742332,
+    "tp": 65,
+    "fp": 1060,
+    "fn": 9,
+    "tn": 55612,
+    "precision": 0.057777777777777775,
+    "recall": 0.8783783783783784,
+    "alerts": 1125,
+    "amount_caught": 6012.08,
+    "amount_missed": 1715.59
+   },
+   {
+    "threshold": 0.0023368687725549165,
+    "tp": 65,
+    "fp": 958,
+    "fn": 9,
+    "tn": 55714,
+    "precision": 0.0635386119257087,
+    "recall": 0.8783783783783784,
+    "alerts": 1023,
+    "amount_caught": 6012.08,
+    "amount_missed": 1715.59
+   },
+   {
+    "threshold": 0.002616243161869388,
+    "tp": 64,
+    "fp": 865,
+    "fn": 10,
+    "tn": 55807,
+    "precision": 0.0688912809472551,
+    "recall": 0.8648648648648649,
+    "alerts": 929,
+    "amount_caught": 6004.08,
+    "amount_missed": 1723.5900000000001
+   },
+   {
+    "threshold": 0.0029289189126416176,
+    "tp": 64,
+    "fp": 799,
+    "fn": 10,
+    "tn": 55873,
+    "precision": 0.07415990730011587,
+    "recall": 0.8648648648648649,
+    "alerts": 863,
+    "amount_caught": 6004.08,
+    "amount_missed": 1723.5900000000001
+   },
+   {
+    "threshold": 0.003278840713829985,
+    "tp": 64,
+    "fp": 714,
+    "fn": 10,
+    "tn": 55958,
+    "precision": 0.08226221079691516,
+    "recall": 0.8648648648648649,
+    "alerts": 778,
+    "amount_caught": 6004.08,
+    "amount_missed": 1723.5900000000001
+   },
+   {
+    "threshold": 0.0036704142389269168,
+    "tp": 64,
+    "fp": 656,
+    "fn": 10,
+    "tn": 56016,
+    "precision": 0.08888888888888889,
+    "recall": 0.8648648648648649,
+    "alerts": 720,
+    "amount_caught": 6004.08,
+    "amount_missed": 1723.5900000000001
+   },
+   {
+    "threshold": 0.004108558427861657,
+    "tp": 64,
+    "fp": 592,
+    "fn": 10,
+    "tn": 56080,
+    "precision": 0.0975609756097561,
+    "recall": 0.8648648648648649,
+    "alerts": 656,
+    "amount_caught": 6004.08,
+    "amount_missed": 1723.5900000000001
+   },
+   {
+    "threshold": 0.004598763294277281,
+    "tp": 63,
+    "fp": 541,
+    "fn": 11,
+    "tn": 56131,
+    "precision": 0.10430463576158941,
+    "recall": 0.8513513513513513,
+    "alerts": 604,
+    "amount_caught": 6000.9400000000005,
+    "amount_missed": 1726.73
+   },
+   {
+    "threshold": 0.005147153737785065,
+    "tp": 63,
+    "fp": 490,
+    "fn": 11,
+    "tn": 56182,
+    "precision": 0.11392405063291139,
+    "recall": 0.8513513513513513,
+    "alerts": 553,
+    "amount_caught": 6000.9400000000005,
+    "amount_missed": 1726.73
+   },
+   {
+    "threshold": 0.005760559854121295,
+    "tp": 63,
+    "fp": 435,
+    "fn": 11,
+    "tn": 56237,
+    "precision": 0.12650602409638553,
+    "recall": 0.8513513513513513,
+    "alerts": 498,
+    "amount_caught": 6000.9400000000005,
+    "amount_missed": 1726.73
+   },
+   {
+    "threshold": 0.00644659424071619,
+    "tp": 63,
+    "fp": 402,
+    "fn": 11,
+    "tn": 56270,
+    "precision": 0.13548387096774195,
+    "recall": 0.8513513513513513,
+    "alerts": 465,
+    "amount_caught": 6000.9400000000005,
+    "amount_missed": 1726.73
+   },
+   {
+    "threshold": 0.007213736787704259,
+    "tp": 63,
+    "fp": 361,
+    "fn": 11,
+    "tn": 56311,
+    "precision": 0.14858490566037735,
+    "recall": 0.8513513513513513,
+    "alerts": 424,
+    "amount_caught": 6000.9400000000005,
+    "amount_missed": 1726.73
+   },
+   {
+    "threshold": 0.008071427420686412,
+    "tp": 63,
+    "fp": 322,
+    "fn": 11,
+    "tn": 56350,
+    "precision": 0.16363636363636364,
+    "recall": 0.8513513513513513,
+    "alerts": 385,
+    "amount_caught": 6000.9400000000005,
+    "amount_missed": 1726.73
+   },
+   {
+    "threshold": 0.009030167216410716,
+    "tp": 62,
+    "fp": 294,
+    "fn": 12,
+    "tn": 56378,
+    "precision": 0.17415730337078653,
+    "recall": 0.8378378378378378,
+    "alerts": 356,
+    "amount_caught": 5366.64,
+    "amount_missed": 2361.03
+   },
+   {
+    "threshold": 0.01010162823958874,
+    "tp": 62,
+    "fp": 262,
+    "fn": 12,
+    "tn": 56410,
+    "precision": 0.19135802469135801,
+    "recall": 0.8378378378378378,
+    "alerts": 324,
+    "amount_caught": 5366.64,
+    "amount_missed": 2361.03
+   },
+   {
+    "threshold": 0.01129877234053042,
+    "tp": 62,
+    "fp": 244,
+    "fn": 12,
+    "tn": 56428,
+    "precision": 0.20261437908496732,
+    "recall": 0.8378378378378378,
+    "alerts": 306,
+    "amount_caught": 5366.64,
+    "amount_missed": 2361.03
+   },
+   {
+    "threshold": 0.012635978999784128,
+    "tp": 62,
+    "fp": 226,
+    "fn": 12,
+    "tn": 56446,
+    "precision": 0.2152777777777778,
+    "recall": 0.8378378378378378,
+    "alerts": 288,
+    "amount_caught": 5366.64,
+    "amount_missed": 2361.03
+   },
+   {
+    "threshold": 0.014129182096329776,
+    "tp": 61,
+    "fp": 205,
+    "fn": 13,
+    "tn": 56467,
+    "precision": 0.22932330827067668,
+    "recall": 0.8243243243243243,
+    "alerts": 266,
+    "amount_caught": 5349.25,
+    "amount_missed": 2378.42
+   },
+   {
+    "threshold": 0.015796015196941612,
+    "tp": 61,
+    "fp": 188,
+    "fn": 13,
+    "tn": 56484,
+    "precision": 0.24497991967871485,
+    "recall": 0.8243243243243243,
+    "alerts": 249,
+    "amount_caught": 5349.25,
+    "amount_missed": 2378.42
+   },
+   {
+    "threshold": 0.017655964600875384,
+    "tp": 61,
+    "fp": 176,
+    "fn": 13,
+    "tn": 56496,
+    "precision": 0.25738396624472576,
+    "recall": 0.8243243243243243,
+    "alerts": 237,
+    "amount_caught": 5349.25,
+    "amount_missed": 2378.42
+   },
+   {
+    "threshold": 0.019730528908714916,
+    "tp": 61,
+    "fp": 162,
+    "fn": 13,
+    "tn": 56510,
+    "precision": 0.273542600896861,
+    "recall": 0.8243243243243243,
+    "alerts": 223,
+    "amount_caught": 5349.25,
+    "amount_missed": 2378.42
+   },
+   {
+    "threshold": 0.022043383297770468,
+    "tp": 61,
+    "fp": 145,
+    "fn": 13,
+    "tn": 56527,
+    "precision": 0.2961165048543689,
+    "recall": 0.8243243243243243,
+    "alerts": 206,
+    "amount_caught": 5349.25,
+    "amount_missed": 2378.42
+   },
+   {
+    "threshold": 0.024620545958076626,
+    "tp": 61,
+    "fp": 133,
+    "fn": 13,
+    "tn": 56539,
+    "precision": 0.31443298969072164,
+    "recall": 0.8243243243243243,
+    "alerts": 194,
+    "amount_caught": 5349.25,
+    "amount_missed": 2378.42
+   },
+   {
+    "threshold": 0.027490543251266097,
+    "tp": 61,
+    "fp": 123,
+    "fn": 13,
+    "tn": 56549,
+    "precision": 0.33152173913043476,
+    "recall": 0.8243243243243243,
+    "alerts": 184,
+    "amount_caught": 5349.25,
+    "amount_missed": 2378.42
+   },
+   {
+    "threshold": 0.03068456907842839,
+    "tp": 61,
+    "fp": 116,
+    "fn": 13,
+    "tn": 56556,
+    "precision": 0.3446327683615819,
+    "recall": 0.8243243243243243,
+    "alerts": 177,
+    "amount_caught": 5349.25,
+    "amount_missed": 2378.42
+   },
+   {
+    "threshold": 0.034236632664045245,
+    "tp": 60,
+    "fp": 107,
+    "fn": 14,
+    "tn": 56565,
+    "precision": 0.3592814371257485,
+    "recall": 0.8108108108108109,
+    "alerts": 167,
+    "amount_caught": 5111.990000000001,
+    "amount_missed": 2615.68
+   },
+   {
+    "threshold": 0.03818368746815633,
+    "tp": 60,
+    "fp": 100,
+    "fn": 14,
+    "tn": 56572,
+    "precision": 0.375,
+    "recall": 0.8108108108108109,
+    "alerts": 160,
+    "amount_caught": 5111.990000000001,
+    "amount_missed": 2615.68
+   },
+   {
+    "threshold": 0.04256573222431854,
+    "tp": 60,
+    "fp": 93,
+    "fn": 14,
+    "tn": 56579,
+    "precision": 0.39215686274509803,
+    "recall": 0.8108108108108109,
+    "alerts": 153,
+    "amount_caught": 5111.990000000001,
+    "amount_missed": 2615.68
+   },
+   {
+    "threshold": 0.04742587317756678,
+    "tp": 60,
+    "fp": 85,
+    "fn": 14,
+    "tn": 56587,
+    "precision": 0.41379310344827586,
+    "recall": 0.8108108108108109,
+    "alerts": 145,
+    "amount_caught": 5111.990000000001,
+    "amount_missed": 2615.68
+   },
+   {
+    "threshold": 0.052810334496751446,
+    "tp": 60,
+    "fp": 80,
+    "fn": 14,
+    "tn": 56592,
+    "precision": 0.42857142857142855,
+    "recall": 0.8108108108108109,
+    "alerts": 140,
+    "amount_caught": 5111.990000000001,
+    "amount_missed": 2615.68
+   },
+   {
+    "threshold": 0.058768401621298774,
+    "tp": 60,
+    "fp": 73,
+    "fn": 14,
+    "tn": 56599,
+    "precision": 0.45112781954887216,
+    "recall": 0.8108108108108109,
+    "alerts": 133,
+    "amount_caught": 5111.990000000001,
+    "amount_missed": 2615.68
+   },
+   {
+    "threshold": 0.0653522800750348,
+    "tp": 58,
+    "fp": 64,
+    "fn": 16,
+    "tn": 56608,
+    "precision": 0.47540983606557374,
+    "recall": 0.7837837837837838,
+    "alerts": 122,
+    "amount_caught": 5092.62,
+    "amount_missed": 2635.0499999999997
+   },
+   {
+    "threshold": 0.07261685019069151,
+    "tp": 58,
+    "fp": 57,
+    "fn": 16,
+    "tn": 56615,
+    "precision": 0.5043478260869565,
+    "recall": 0.7837837837837838,
+    "alerts": 115,
+    "amount_caught": 5092.62,
+    "amount_missed": 2635.0499999999997
+   },
+   {
+    "threshold": 0.08061929645019827,
+    "tp": 58,
+    "fp": 52,
+    "fn": 16,
+    "tn": 56620,
+    "precision": 0.5272727272727272,
+    "recall": 0.7837837837837838,
+    "alerts": 110,
+    "amount_caught": 5092.62,
+    "amount_missed": 2635.0499999999997
+   },
+   {
+    "threshold": 0.0894185890394726,
+    "tp": 58,
+    "fp": 49,
+    "fn": 16,
+    "tn": 56623,
+    "precision": 0.5420560747663551,
+    "recall": 0.7837837837837838,
+    "alerts": 107,
+    "amount_caught": 5092.62,
+    "amount_missed": 2635.0499999999997
+   },
+   {
+    "threshold": 0.09907479509799466,
+    "tp": 58,
+    "fp": 46,
+    "fn": 16,
+    "tn": 56626,
+    "precision": 0.5576923076923077,
+    "recall": 0.7837837837837838,
+    "alerts": 104,
+    "amount_caught": 5092.62,
+    "amount_missed": 2635.0499999999997
+   },
+   {
+    "threshold": 0.10964819843996024,
+    "tp": 58,
+    "fp": 39,
+    "fn": 16,
+    "tn": 56633,
+    "precision": 0.5979381443298969,
+    "recall": 0.7837837837837838,
+    "alerts": 97,
+    "amount_caught": 5092.62,
+    "amount_missed": 2635.0499999999997
+   },
+   {
+    "threshold": 0.12119820971837751,
+    "tp": 57,
+    "fp": 39,
+    "fn": 17,
+    "tn": 56633,
+    "precision": 0.59375,
+    "recall": 0.7702702702702703,
+    "alerts": 96,
+    "amount_caught": 5090.4,
+    "amount_missed": 2637.27
+   },
+   {
+    "threshold": 0.13378205460318254,
+    "tp": 57,
+    "fp": 35,
+    "fn": 17,
+    "tn": 56637,
+    "precision": 0.6195652173913043,
+    "recall": 0.7702702702702703,
+    "alerts": 92,
+    "amount_caught": 5090.4,
+    "amount_missed": 2637.27
+   },
+   {
+    "threshold": 0.14745323602641078,
+    "tp": 57,
+    "fp": 35,
+    "fn": 17,
+    "tn": 56637,
+    "precision": 0.6195652173913043,
+    "recall": 0.7702702702702703,
+    "alerts": 92,
+    "amount_caught": 5090.4,
+    "amount_missed": 2637.27
+   },
+   {
+    "threshold": 0.16225977827944987,
+    "tp": 57,
+    "fp": 32,
+    "fn": 17,
+    "tn": 56640,
+    "precision": 0.6404494382022472,
+    "recall": 0.7702702702702703,
+    "alerts": 89,
+    "amount_caught": 5090.4,
+    "amount_missed": 2637.27
+   },
+   {
+    "threshold": 0.17824227588324382,
+    "tp": 57,
+    "fp": 28,
+    "fn": 17,
+    "tn": 56644,
+    "precision": 0.6705882352941176,
+    "recall": 0.7702702702702703,
+    "alerts": 85,
+    "amount_caught": 5090.4,
+    "amount_missed": 2637.27
+   },
+   {
+    "threshold": 0.19543178850733745,
+    "tp": 57,
+    "fp": 27,
+    "fn": 17,
+    "tn": 56645,
+    "precision": 0.6785714285714286,
+    "recall": 0.7702702702702703,
+    "alerts": 84,
+    "amount_caught": 5090.4,
+    "amount_missed": 2637.27
+   },
+   {
+    "threshold": 0.21384764413421095,
+    "tp": 57,
+    "fp": 27,
+    "fn": 17,
+    "tn": 56645,
+    "precision": 0.6785714285714286,
+    "recall": 0.7702702702702703,
+    "alerts": 84,
+    "amount_caught": 5090.4,
+    "amount_missed": 2637.27
+   },
+   {
+    "threshold": 0.2334952349158577,
+    "tp": 57,
+    "fp": 25,
+    "fn": 17,
+    "tn": 56647,
+    "precision": 0.6951219512195121,
+    "recall": 0.7702702702702703,
+    "alerts": 82,
+    "amount_caught": 5090.4,
+    "amount_missed": 2637.27
+   },
+   {
+    "threshold": 0.25436391187042023,
+    "tp": 56,
+    "fp": 24,
+    "fn": 18,
+    "tn": 56648,
+    "precision": 0.7,
+    "recall": 0.7567567567567568,
+    "alerts": 80,
+    "amount_caught": 5089.4,
+    "amount_missed": 2638.27
+   },
+   {
+    "threshold": 0.276425103222867,
+    "tp": 56,
+    "fp": 23,
+    "fn": 18,
+    "tn": 56649,
+    "precision": 0.7088607594936709,
+    "recall": 0.7567567567567568,
+    "alerts": 79,
+    "amount_caught": 5089.4,
+    "amount_missed": 2638.27
+   },
+   {
+    "threshold": 0.2996307938518026,
+    "tp": 56,
+    "fp": 17,
+    "fn": 18,
+    "tn": 56655,
+    "precision": 0.7671232876712328,
+    "recall": 0.7567567567567568,
+    "alerts": 73,
+    "amount_caught": 5089.4,
+    "amount_missed": 2638.27
+   },
+   {
+    "threshold": 0.3239125068636749,
+    "tp": 56,
+    "fp": 16,
+    "fn": 18,
+    "tn": 56656,
+    "precision": 0.7777777777777778,
+    "recall": 0.7567567567567568,
+    "alerts": 72,
+    "amount_caught": 5089.4,
+    "amount_missed": 2638.27
+   },
+   {
+    "threshold": 0.34918091998784245,
+    "tp": 56,
+    "fp": 16,
+    "fn": 18,
+    "tn": 56656,
+    "precision": 0.7777777777777778,
+    "recall": 0.7567567567567568,
+    "alerts": 72,
+    "amount_caught": 5089.4,
+    "amount_missed": 2638.27
+   },
+   {
+    "threshold": 0.37532622736160026,
+    "tp": 56,
+    "fp": 15,
+    "fn": 18,
+    "tn": 56657,
+    "precision": 0.7887323943661971,
+    "recall": 0.7567567567567568,
+    "alerts": 71,
+    "amount_caught": 5089.4,
+    "amount_missed": 2638.27
+   },
+   {
+    "threshold": 0.4022193209002323,
+    "tp": 56,
+    "fp": 14,
+    "fn": 18,
+    "tn": 56658,
+    "precision": 0.8,
+    "recall": 0.7567567567567568,
+    "alerts": 70,
+    "amount_caught": 5089.4,
+    "amount_missed": 2638.27
+   },
+   {
+    "threshold": 0.42971381628665983,
+    "tp": 56,
+    "fp": 14,
+    "fn": 18,
+    "tn": 56658,
+    "precision": 0.8,
+    "recall": 0.7567567567567568,
+    "alerts": 70,
+    "amount_caught": 5089.4,
+    "amount_missed": 2638.27
+   },
+   {
+    "threshold": 0.4576488902444078,
+    "tp": 56,
+    "fp": 14,
+    "fn": 18,
+    "tn": 56658,
+    "precision": 0.8,
+    "recall": 0.7567567567567568,
+    "alerts": 70,
+    "amount_caught": 5089.4,
+    "amount_missed": 2638.27
+   },
+   {
+    "threshold": 0.48585283368038146,
+    "tp": 56,
+    "fp": 14,
+    "fn": 18,
+    "tn": 56658,
+    "precision": 0.8,
+    "recall": 0.7567567567567568,
+    "alerts": 70,
+    "amount_caught": 5089.4,
+    "amount_missed": 2638.27
+   },
+   {
+    "threshold": 0.5141471663196187,
+    "tp": 56,
+    "fp": 14,
+    "fn": 18,
+    "tn": 56658,
+    "precision": 0.8,
+    "recall": 0.7567567567567568,
+    "alerts": 70,
+    "amount_caught": 5089.4,
+    "amount_missed": 2638.27
+   },
+   {
+    "threshold": 0.5423511097555928,
+    "tp": 56,
+    "fp": 14,
+    "fn": 18,
+    "tn": 56658,
+    "precision": 0.8,
+    "recall": 0.7567567567567568,
+    "alerts": 70,
+    "amount_caught": 5089.4,
+    "amount_missed": 2638.27
+   },
+   {
+    "threshold": 0.5702861837133402,
+    "tp": 56,
+    "fp": 14,
+    "fn": 18,
+    "tn": 56658,
+    "precision": 0.8,
+    "recall": 0.7567567567567568,
+    "alerts": 70,
+    "amount_caught": 5089.4,
+    "amount_missed": 2638.27
+   },
+   {
+    "threshold": 0.5977806790997677,
+    "tp": 56,
+    "fp": 13,
+    "fn": 18,
+    "tn": 56659,
+    "precision": 0.8115942028985508,
+    "recall": 0.7567567567567568,
+    "alerts": 69,
+    "amount_caught": 5089.4,
+    "amount_missed": 2638.27
+   },
+   {
+    "threshold": 0.6246737726383996,
+    "tp": 56,
+    "fp": 13,
+    "fn": 18,
+    "tn": 56659,
+    "precision": 0.8115942028985508,
+    "recall": 0.7567567567567568,
+    "alerts": 69,
+    "amount_caught": 5089.4,
+    "amount_missed": 2638.27
+   },
+   {
+    "threshold": 0.6508190800121579,
+    "tp": 56,
+    "fp": 11,
+    "fn": 18,
+    "tn": 56661,
+    "precision": 0.835820895522388,
+    "recall": 0.7567567567567568,
+    "alerts": 67,
+    "amount_caught": 5089.4,
+    "amount_missed": 2638.27
+   },
+   {
+    "threshold": 0.6760874931363251,
+    "tp": 56,
+    "fp": 11,
+    "fn": 18,
+    "tn": 56661,
+    "precision": 0.835820895522388,
+    "recall": 0.7567567567567568,
+    "alerts": 67,
+    "amount_caught": 5089.4,
+    "amount_missed": 2638.27
+   },
+   {
+    "threshold": 0.7003692061481975,
+    "tp": 56,
+    "fp": 10,
+    "fn": 18,
+    "tn": 56662,
+    "precision": 0.8484848484848485,
+    "recall": 0.7567567567567568,
+    "alerts": 66,
+    "amount_caught": 5089.4,
+    "amount_missed": 2638.27
+   },
+   {
+    "threshold": 0.7235748967771329,
+    "tp": 56,
+    "fp": 9,
+    "fn": 18,
+    "tn": 56663,
+    "precision": 0.8615384615384616,
+    "recall": 0.7567567567567568,
+    "alerts": 65,
+    "amount_caught": 5089.4,
+    "amount_missed": 2638.27
+   },
+   {
+    "threshold": 0.74563608812958,
+    "tp": 56,
+    "fp": 7,
+    "fn": 18,
+    "tn": 56665,
+    "precision": 0.8888888888888888,
+    "recall": 0.7567567567567568,
+    "alerts": 63,
+    "amount_caught": 5089.4,
+    "amount_missed": 2638.27
+   },
+   {
+    "threshold": 0.7665047650841424,
+    "tp": 56,
+    "fp": 7,
+    "fn": 18,
+    "tn": 56665,
+    "precision": 0.8888888888888888,
+    "recall": 0.7567567567567568,
+    "alerts": 63,
+    "amount_caught": 5089.4,
+    "amount_missed": 2638.27
+   },
+   {
+    "threshold": 0.786152355865789,
+    "tp": 56,
+    "fp": 7,
+    "fn": 18,
+    "tn": 56665,
+    "precision": 0.8888888888888888,
+    "recall": 0.7567567567567568,
+    "alerts": 63,
+    "amount_caught": 5089.4,
+    "amount_missed": 2638.27
+   },
+   {
+    "threshold": 0.8045682114926626,
+    "tp": 56,
+    "fp": 7,
+    "fn": 18,
+    "tn": 56665,
+    "precision": 0.8888888888888888,
+    "recall": 0.7567567567567568,
+    "alerts": 63,
+    "amount_caught": 5089.4,
+    "amount_missed": 2638.27
+   },
+   {
+    "threshold": 0.8217577241167563,
+    "tp": 55,
+    "fp": 7,
+    "fn": 19,
+    "tn": 56665,
+    "precision": 0.8870967741935484,
+    "recall": 0.7432432432432432,
+    "alerts": 62,
+    "amount_caught": 5049.500000000001,
+    "amount_missed": 2678.17
+   },
+   {
+    "threshold": 0.8377402217205502,
+    "tp": 55,
+    "fp": 7,
+    "fn": 19,
+    "tn": 56665,
+    "precision": 0.8870967741935484,
+    "recall": 0.7432432432432432,
+    "alerts": 62,
+    "amount_caught": 5049.500000000001,
+    "amount_missed": 2678.17
+   },
+   {
+    "threshold": 0.8525467639735892,
+    "tp": 55,
+    "fp": 7,
+    "fn": 19,
+    "tn": 56665,
+    "precision": 0.8870967741935484,
+    "recall": 0.7432432432432432,
+    "alerts": 62,
+    "amount_caught": 5049.500000000001,
+    "amount_missed": 2678.17
+   },
+   {
+    "threshold": 0.8662179453968176,
+    "tp": 55,
+    "fp": 7,
+    "fn": 19,
+    "tn": 56665,
+    "precision": 0.8870967741935484,
+    "recall": 0.7432432432432432,
+    "alerts": 62,
+    "amount_caught": 5049.500000000001,
+    "amount_missed": 2678.17
+   },
+   {
+    "threshold": 0.8788017902816225,
+    "tp": 55,
+    "fp": 7,
+    "fn": 19,
+    "tn": 56665,
+    "precision": 0.8870967741935484,
+    "recall": 0.7432432432432432,
+    "alerts": 62,
+    "amount_caught": 5049.500000000001,
+    "amount_missed": 2678.17
+   },
+   {
+    "threshold": 0.8903518015600397,
+    "tp": 54,
+    "fp": 7,
+    "fn": 20,
+    "tn": 56665,
+    "precision": 0.8852459016393442,
+    "recall": 0.7297297297297297,
+    "alerts": 61,
+    "amount_caught": 5048.740000000001,
+    "amount_missed": 2678.93
+   },
+   {
+    "threshold": 0.9009252049020053,
+    "tp": 54,
+    "fp": 7,
+    "fn": 20,
+    "tn": 56665,
+    "precision": 0.8852459016393442,
+    "recall": 0.7297297297297297,
+    "alerts": 61,
+    "amount_caught": 5048.740000000001,
+    "amount_missed": 2678.93
+   },
+   {
+    "threshold": 0.9105814109605275,
+    "tp": 54,
+    "fp": 7,
+    "fn": 20,
+    "tn": 56665,
+    "precision": 0.8852459016393442,
+    "recall": 0.7297297297297297,
+    "alerts": 61,
+    "amount_caught": 5048.740000000001,
+    "amount_missed": 2678.93
+   },
+   {
+    "threshold": 0.9193807035498018,
+    "tp": 54,
+    "fp": 7,
+    "fn": 20,
+    "tn": 56665,
+    "precision": 0.8852459016393442,
+    "recall": 0.7297297297297297,
+    "alerts": 61,
+    "amount_caught": 5048.740000000001,
+    "amount_missed": 2678.93
+   },
+   {
+    "threshold": 0.9273831498093086,
+    "tp": 54,
+    "fp": 7,
+    "fn": 20,
+    "tn": 56665,
+    "precision": 0.8852459016393442,
+    "recall": 0.7297297297297297,
+    "alerts": 61,
+    "amount_caught": 5048.740000000001,
+    "amount_missed": 2678.93
+   },
+   {
+    "threshold": 0.9346477199249652,
+    "tp": 54,
+    "fp": 6,
+    "fn": 20,
+    "tn": 56666,
+    "precision": 0.9,
+    "recall": 0.7297297297297297,
+    "alerts": 60,
+    "amount_caught": 5048.740000000001,
+    "amount_missed": 2678.93
+   },
+   {
+    "threshold": 0.9412315983787013,
+    "tp": 54,
+    "fp": 5,
+    "fn": 20,
+    "tn": 56667,
+    "precision": 0.9152542372881356,
+    "recall": 0.7297297297297297,
+    "alerts": 59,
+    "amount_caught": 5048.740000000001,
+    "amount_missed": 2678.93
+   },
+   {
+    "threshold": 0.9471896655032486,
+    "tp": 54,
+    "fp": 5,
+    "fn": 20,
+    "tn": 56667,
+    "precision": 0.9152542372881356,
+    "recall": 0.7297297297297297,
+    "alerts": 59,
+    "amount_caught": 5048.740000000001,
+    "amount_missed": 2678.93
+   },
+   {
+    "threshold": 0.9525741268224334,
+    "tp": 52,
+    "fp": 5,
+    "fn": 22,
+    "tn": 56667,
+    "precision": 0.9122807017543859,
+    "recall": 0.7027027027027027,
+    "alerts": 57,
+    "amount_caught": 5003.86,
+    "amount_missed": 2723.81
+   },
+   {
+    "threshold": 0.9574342677756814,
+    "tp": 51,
+    "fp": 4,
+    "fn": 23,
+    "tn": 56668,
+    "precision": 0.9272727272727272,
+    "recall": 0.6891891891891891,
+    "alerts": 55,
+    "amount_caught": 4007.59,
+    "amount_missed": 3720.0799999999995
+   },
+   {
+    "threshold": 0.9618163125318437,
+    "tp": 51,
+    "fp": 3,
+    "fn": 23,
+    "tn": 56669,
+    "precision": 0.9444444444444444,
+    "recall": 0.6891891891891891,
+    "alerts": 54,
+    "amount_caught": 4007.59,
+    "amount_missed": 3720.0799999999995
+   },
+   {
+    "threshold": 0.9657633673359548,
+    "tp": 49,
+    "fp": 3,
+    "fn": 25,
+    "tn": 56669,
+    "precision": 0.9423076923076923,
+    "recall": 0.6621621621621622,
+    "alerts": 52,
+    "amount_caught": 3758.73,
+    "amount_missed": 3968.94
+   },
+   {
+    "threshold": 0.9693154309215717,
+    "tp": 49,
+    "fp": 3,
+    "fn": 25,
+    "tn": 56669,
+    "precision": 0.9423076923076923,
+    "recall": 0.6621621621621622,
+    "alerts": 52,
+    "amount_caught": 3758.73,
+    "amount_missed": 3968.94
+   },
+   {
+    "threshold": 0.972509456748734,
+    "tp": 49,
+    "fp": 3,
+    "fn": 25,
+    "tn": 56669,
+    "precision": 0.9423076923076923,
+    "recall": 0.6621621621621622,
+    "alerts": 52,
+    "amount_caught": 3758.73,
+    "amount_missed": 3968.94
+   },
+   {
+    "threshold": 0.9753794540419234,
+    "tp": 48,
+    "fp": 3,
+    "fn": 26,
+    "tn": 56669,
+    "precision": 0.9411764705882353,
+    "recall": 0.6486486486486487,
+    "alerts": 51,
+    "amount_caught": 3713.2200000000003,
+    "amount_missed": 4014.45
+   },
+   {
+    "threshold": 0.9779566167022294,
+    "tp": 48,
+    "fp": 3,
+    "fn": 26,
+    "tn": 56669,
+    "precision": 0.9411764705882353,
+    "recall": 0.6486486486486487,
+    "alerts": 51,
+    "amount_caught": 3713.2200000000003,
+    "amount_missed": 4014.45
+   },
+   {
+    "threshold": 0.980269471091285,
+    "tp": 48,
+    "fp": 3,
+    "fn": 26,
+    "tn": 56669,
+    "precision": 0.9411764705882353,
+    "recall": 0.6486486486486487,
+    "alerts": 51,
+    "amount_caught": 3713.2200000000003,
+    "amount_missed": 4014.45
+   },
+   {
+    "threshold": 0.9823440353991246,
+    "tp": 48,
+    "fp": 2,
+    "fn": 26,
+    "tn": 56670,
+    "precision": 0.96,
+    "recall": 0.6486486486486487,
+    "alerts": 50,
+    "amount_caught": 3713.2200000000003,
+    "amount_missed": 4014.45
+   },
+   {
+    "threshold": 0.9842039848030584,
+    "tp": 48,
+    "fp": 1,
+    "fn": 26,
+    "tn": 56671,
+    "precision": 0.9795918367346939,
+    "recall": 0.6486486486486487,
+    "alerts": 49,
+    "amount_caught": 3713.2200000000003,
+    "amount_missed": 4014.45
+   },
+   {
+    "threshold": 0.9858708179036703,
+    "tp": 47,
+    "fp": 1,
+    "fn": 27,
+    "tn": 56671,
+    "precision": 0.9791666666666666,
+    "recall": 0.6351351351351351,
+    "alerts": 48,
+    "amount_caught": 3712.4599999999996,
+    "amount_missed": 4015.21
+   },
+   {
+    "threshold": 0.9873640210002159,
+    "tp": 46,
+    "fp": 1,
+    "fn": 28,
+    "tn": 56671,
+    "precision": 0.9787234042553191,
+    "recall": 0.6216216216216216,
+    "alerts": 47,
+    "amount_caught": 3703.1699999999996,
+    "amount_missed": 4024.5000000000005
+   },
+   {
+    "threshold": 0.9887012276594696,
+    "tp": 46,
+    "fp": 0,
+    "fn": 28,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.6216216216216216,
+    "alerts": 46,
+    "amount_caught": 3703.1699999999996,
+    "amount_missed": 4024.5000000000005
+   },
+   {
+    "threshold": 0.9898983717604112,
+    "tp": 46,
+    "fp": 0,
+    "fn": 28,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.6216216216216216,
+    "alerts": 46,
+    "amount_caught": 3703.1699999999996,
+    "amount_missed": 4024.5000000000005
+   },
+   {
+    "threshold": 0.9909698327835893,
+    "tp": 45,
+    "fp": 0,
+    "fn": 29,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.6081081081081081,
+    "alerts": 45,
+    "amount_caught": 3625.2799999999997,
+    "amount_missed": 4102.39
+   },
+   {
+    "threshold": 0.9919285725793137,
+    "tp": 45,
+    "fp": 0,
+    "fn": 29,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.6081081081081081,
+    "alerts": 45,
+    "amount_caught": 3625.2799999999997,
+    "amount_missed": 4102.39
+   },
+   {
+    "threshold": 0.9927862632122957,
+    "tp": 45,
+    "fp": 0,
+    "fn": 29,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.6081081081081081,
+    "alerts": 45,
+    "amount_caught": 3625.2799999999997,
+    "amount_missed": 4102.39
+   },
+   {
+    "threshold": 0.9935534057592837,
+    "tp": 43,
+    "fp": 0,
+    "fn": 31,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.581081081081081,
+    "alerts": 43,
+    "amount_caught": 3566.78,
+    "amount_missed": 4160.89
+   },
+   {
+    "threshold": 0.9942394401458787,
+    "tp": 42,
+    "fp": 0,
+    "fn": 32,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.5675675675675675,
+    "alerts": 42,
+    "amount_caught": 3410.7799999999997,
+    "amount_missed": 4316.889999999999
+   },
+   {
+    "threshold": 0.9948528462622148,
+    "tp": 42,
+    "fp": 0,
+    "fn": 32,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.5675675675675675,
+    "alerts": 42,
+    "amount_caught": 3410.7799999999997,
+    "amount_missed": 4316.889999999999
+   },
+   {
+    "threshold": 0.9954012367057227,
+    "tp": 40,
+    "fp": 0,
+    "fn": 34,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.5405405405405406,
+    "alerts": 40,
+    "amount_caught": 3408.78,
+    "amount_missed": 4318.89
+   },
+   {
+    "threshold": 0.9958914415721383,
+    "tp": 39,
+    "fp": 0,
+    "fn": 35,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.527027027027027,
+    "alerts": 39,
+    "amount_caught": 3407.1899999999996,
+    "amount_missed": 4320.48
+   },
+   {
+    "threshold": 0.996329585761073,
+    "tp": 36,
+    "fp": 0,
+    "fn": 38,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.4864864864864865,
+    "alerts": 36,
+    "amount_caught": 3406.81,
+    "amount_missed": 4320.86
+   },
+   {
+    "threshold": 0.99672115928617,
+    "tp": 35,
+    "fp": 0,
+    "fn": 39,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.47297297297297297,
+    "alerts": 35,
+    "amount_caught": 3406.81,
+    "amount_missed": 4320.860000000001
+   },
+   {
+    "threshold": 0.9970710810873584,
+    "tp": 33,
+    "fp": 0,
+    "fn": 41,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.44594594594594594,
+    "alerts": 33,
+    "amount_caught": 3105.84,
+    "amount_missed": 4621.83
+   },
+   {
+    "threshold": 0.9973837568381305,
+    "tp": 32,
+    "fp": 0,
+    "fn": 42,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.43243243243243246,
+    "alerts": 32,
+    "amount_caught": 3105.0800000000004,
+    "amount_missed": 4622.59
+   },
+   {
+    "threshold": 0.9976631312274452,
+    "tp": 30,
+    "fp": 0,
+    "fn": 44,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.40540540540540543,
+    "alerts": 30,
+    "amount_caught": 3100.18,
+    "amount_missed": 4627.490000000001
+   },
+   {
+    "threshold": 0.9979127351764258,
+    "tp": 27,
+    "fp": 0,
+    "fn": 47,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.36486486486486486,
+    "alerts": 27,
+    "amount_caught": 1593.71,
+    "amount_missed": 6133.96
+   },
+   {
+    "threshold": 0.9981357284265405,
+    "tp": 25,
+    "fp": 0,
+    "fn": 49,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.33783783783783783,
+    "alerts": 25,
+    "amount_caught": 1497.8899999999999,
+    "amount_missed": 6229.78
+   },
+   {
+    "threshold": 0.9983349379099786,
+    "tp": 25,
+    "fp": 0,
+    "fn": 49,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.33783783783783783,
+    "alerts": 25,
+    "amount_caught": 1497.8899999999999,
+    "amount_missed": 6229.78
+   },
+   {
+    "threshold": 0.9985128922857244,
+    "tp": 22,
+    "fp": 0,
+    "fn": 52,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.2972972972972973,
+    "alerts": 22,
+    "amount_caught": 1489.61,
+    "amount_missed": 6238.06
+   },
+   {
+    "threshold": 0.9986718529972413,
+    "tp": 18,
+    "fp": 0,
+    "fn": 56,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.24324324324324326,
+    "alerts": 18,
+    "amount_caught": 1386.37,
+    "amount_missed": 6341.3
+   },
+   {
+    "threshold": 0.9988138421804101,
+    "tp": 18,
+    "fp": 0,
+    "fn": 56,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.24324324324324326,
+    "alerts": 18,
+    "amount_caught": 1386.37,
+    "amount_missed": 6341.3
+   },
+   {
+    "threshold": 0.998940667723884,
+    "tp": 15,
+    "fp": 0,
+    "fn": 59,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.20270270270270271,
+    "alerts": 15,
+    "amount_caught": 995.5899999999999,
+    "amount_missed": 6732.080000000001
+   },
+   {
+    "threshold": 0.9990539457586497,
+    "tp": 11,
+    "fp": 0,
+    "fn": 63,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.14864864864864866,
+    "alerts": 11,
+    "amount_caught": 894.0799999999999,
+    "amount_missed": 6833.59
+   },
+   {
+    "threshold": 0.9991551208295613,
+    "tp": 10,
+    "fp": 0,
+    "fn": 64,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.13513513513513514,
+    "alerts": 10,
+    "amount_caught": 771.4,
+    "amount_missed": 6956.27
+   },
+   {
+    "threshold": 0.9992454839790319,
+    "tp": 8,
+    "fp": 0,
+    "fn": 66,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.10810810810810811,
+    "alerts": 8,
+    "amount_caught": 735.6399999999999,
+    "amount_missed": 6992.029999999999
+   },
+   {
+    "threshold": 0.9993261889520297,
+    "tp": 7,
+    "fp": 0,
+    "fn": 67,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.0945945945945946,
+    "alerts": 7,
+    "amount_caught": 490.64,
+    "amount_missed": 7237.029999999999
+   },
+   {
+    "threshold": 0.9993982667120044,
+    "tp": 4,
+    "fp": 0,
+    "fn": 70,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.05405405405405406,
+    "alerts": 4,
+    "amount_caught": 487.69,
+    "amount_missed": 7239.9800000000005
+   },
+   {
+    "threshold": 0.9994626384393849,
+    "tp": 3,
+    "fp": 0,
+    "fn": 71,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.04054054054054054,
+    "alerts": 3,
+    "amount_caught": 486.91999999999996,
+    "amount_missed": 7240.75
+   },
+   {
+    "threshold": 0.9995201271677474,
+    "tp": 1,
+    "fp": 0,
+    "fn": 73,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.013513513513513514,
+    "alerts": 1,
+    "amount_caught": 349.08,
+    "amount_missed": 7378.59
+   },
+   {
+    "threshold": 0.9995714681976299,
+    "tp": 1,
+    "fp": 0,
+    "fn": 73,
+    "tn": 56672,
+    "precision": 1.0,
+    "recall": 0.013513513513513514,
+    "alerts": 1,
+    "amount_caught": 349.08,
+    "amount_missed": 7378.59
+   },
+   {
+    "threshold": 0.9996173184141611,
+    "tp": 0,
+    "fp": 0,
+    "fn": 74,
+    "tn": 56672,
+    "precision": 0.0,
+    "recall": 0.0,
+    "alerts": 0,
+    "amount_caught": 0.0,
+    "amount_missed": 7727.67
+   },
+   {
+    "threshold": 0.9996582646221084,
+    "tp": 0,
+    "fp": 0,
+    "fn": 74,
+    "tn": 56672,
+    "precision": 0.0,
+    "recall": 0.0,
+    "alerts": 0,
+    "amount_caught": 0.0,
+    "amount_missed": 7727.67
+   },
+   {
+    "threshold": 0.9996948310005378,
+    "tp": 0,
+    "fp": 0,
+    "fn": 74,
+    "tn": 56672,
+    "precision": 0.0,
+    "recall": 0.0,
+    "alerts": 0,
+    "amount_caught": 0.0,
+    "amount_missed": 7727.67
+   },
+   {
+    "threshold": 0.9997274857689482,
+    "tp": 0,
+    "fp": 0,
+    "fn": 74,
+    "tn": 56672,
+    "precision": 0.0,
+    "recall": 0.0,
+    "alerts": 0,
+    "amount_caught": 0.0,
+    "amount_missed": 7727.67
+   },
+   {
+    "threshold": 0.9997566471473772,
+    "tp": 0,
+    "fp": 0,
+    "fn": 74,
+    "tn": 56672,
+    "precision": 0.0,
+    "recall": 0.0,
+    "alerts": 0,
+    "amount_caught": 0.0,
+    "amount_missed": 7727.67
+   },
+   {
+    "threshold": 0.9997826886845423,
+    "tp": 0,
+    "fp": 0,
+    "fn": 74,
+    "tn": 56672,
+    "precision": 0.0,
+    "recall": 0.0,
+    "alerts": 0,
+    "amount_caught": 0.0,
+    "amount_missed": 7727.67
+   },
+   {
+    "threshold": 0.9998059440204478,
+    "tp": 0,
+    "fp": 0,
+    "fn": 74,
+    "tn": 56672,
+    "precision": 0.0,
+    "recall": 0.0,
+    "alerts": 0,
+    "amount_caught": 0.0,
+    "amount_missed": 7727.67
+   },
+   {
+    "threshold": 0.999826711143026,
+    "tp": 0,
+    "fp": 0,
+    "fn": 74,
+    "tn": 56672,
+    "precision": 0.0,
+    "recall": 0.0,
+    "alerts": 0,
+    "amount_caught": 0.0,
+    "amount_missed": 7727.67
+   },
+   {
+    "threshold": 0.999845256192204,
+    "tp": 0,
+    "fp": 0,
+    "fn": 74,
+    "tn": 56672,
+    "precision": 0.0,
+    "recall": 0.0,
+    "alerts": 0,
+    "amount_caught": 0.0,
+    "amount_missed": 7727.67
+   },
+   {
+    "threshold": 0.9998618168592179,
+    "tp": 0,
+    "fp": 0,
+    "fn": 74,
+    "tn": 56672,
+    "precision": 0.0,
+    "recall": 0.0,
+    "alerts": 0,
+    "amount_caught": 0.0,
+    "amount_missed": 7727.67
+   },
+   {
+    "threshold": 0.9998766054240137,
+    "tp": 0,
+    "fp": 0,
+    "fn": 74,
+    "tn": 56672,
+    "precision": 0.0,
+    "recall": 0.0,
+    "alerts": 0,
+    "amount_caught": 0.0,
+    "amount_missed": 7727.67
+   }
+  ],
+  "points": [
+   [
+    155,
+    0.012222,
+    0,
+    892.16
+   ],
+   [
+    206,
+    0.041613,
+    0,
+    10.62
+   ],
+   [
+    338,
+    0.048587,
+    0,
+    8182.7
+   ],
+   [
+    518,
+    0.17401,
+    0,
+    1.0
+   ],
+   [
+    680,
+    0.983896,
+    0,
+    0.77
+   ],
+   [
+    912,
+    0.022762,
+    0,
+    1.0
+   ],
+   [
+    1123,
+    0.011878,
+    0,
+    751.75
+   ],
+   [
+    1157,
+    0.032088,
+    0,
+    272.39
+   ],
+   [
+    1498,
+    0.018895,
+    0,
+    183.57
+   ],
+   [
+    1574,
+    0.015003,
+    0,
+    3.75
+   ],
+   [
+    1616,
+    0.229074,
+    0,
+    0.77
+   ],
+   [
+    1885,
+    0.999362,
+    1,
+    1.18
+   ],
+   [
+    1903,
+    0.117838,
+    1,
+    2.22
+   ],
+   [
+    2124,
+    0.179922,
+    0,
+    302.65
+   ],
+   [
+    2247,
+    0.998361,
+    1,
+    0.77
+   ],
+   [
+    2270,
+    0.014101,
+    0,
+    6.99
+   ],
+   [
+    2580,
+    0.010939,
+    0,
+    429.89
+   ],
+   [
+    2643,
+    0.999045,
+    1,
+    94.82
+   ],
+   [
+    2841,
+    0.024634,
+    0,
+    3.12
+   ],
+   [
+    2859,
+    0.0171,
+    0,
+    1.56
+   ],
+   [
+    3148,
+    0.36817,
+    0,
+    98.87
+   ],
+   [
+    3415,
+    0.019367,
+    0,
+    20.43
+   ],
+   [
+    3751,
+    0.052129,
+    0,
+    1415.31
+   ],
+   [
+    4138,
+    0.002484,
+    1,
+    8.0
+   ],
+   [
+    4374,
+    0.018774,
+    0,
+    278.79
+   ],
+   [
+    4486,
+    0.094443,
+    0,
+    3249.73
+   ],
+   [
+    4659,
+    0.069295,
+    0,
+    105.93
+   ],
+   [
+    5410,
+    0.954096,
+    1,
+    996.27
+   ],
+   [
+    5749,
+    0.129798,
+    0,
+    1454.29
+   ],
+   [
+    5804,
+    0.074966,
+    0,
+    0.0
+   ],
+   [
+    5806,
+    0.045805,
+    0,
+    0.0
+   ],
+   [
+    5903,
+    0.010038,
+    0,
+    284.49
+   ],
+   [
+    5997,
+    0.013627,
+    0,
+    8.65
+   ],
+   [
+    6063,
+    0.021698,
+    0,
+    60.9
+   ],
+   [
+    6297,
+    0.125191,
+    0,
+    0.01
+   ],
+   [
+    6415,
+    0.011809,
+    0,
+    17.35
+   ],
+   [
+    6426,
+    0.031933,
+    0,
+    150.15
+   ],
+   [
+    6463,
+    0.100645,
+    0,
+    290.8
+   ],
+   [
+    6532,
+    0.010643,
+    0,
+    17.35
+   ],
+   [
+    6724,
+    0.996,
+    1,
+    0.0
+   ],
+   [
+    6745,
+    0.020509,
+    0,
+    9.84
+   ],
+   [
+    6772,
+    0.125383,
+    0,
+    1.0
+   ],
+   [
+    6782,
+    0.99571,
+    1,
+    1.59
+   ],
+   [
+    6810,
+    0.021445,
+    0,
+    675.0
+   ],
+   [
+    6851,
+    0.995353,
+    1,
+    0.0
+   ],
+   [
+    7006,
+    0.012886,
+    0,
+    64.6
+   ],
+   [
+    7104,
+    0.021264,
+    0,
+    185.09
+   ],
+   [
+    7387,
+    0.047707,
+    0,
+    272.8
+   ],
+   [
+    7652,
+    0.017127,
+    0,
+    372.25
+   ],
+   [
+    7762,
+    0.999178,
+    1,
+    0.76
+   ],
+   [
+    7780,
+    0.997176,
+    1,
+    0.76
+   ],
+   [
+    7790,
+    0.999139,
+    1,
+    122.68
+   ],
+   [
+    8117,
+    0.012194,
+    0,
+    1499.0
+   ],
+   [
+    8169,
+    0.016024,
+    0,
+    29.56
+   ],
+   [
+    8611,
+    0.012974,
+    0,
+    45.0
+   ],
+   [
+    9249,
+    0.995963,
+    1,
+    0.0
+   ],
+   [
+    9334,
+    0.689193,
+    0,
+    1059.28
+   ],
+   [
+    9568,
+    0.962813,
+    1,
+    1.0
+   ],
+   [
+    10358,
+    0.99853,
+    1,
+    1.1
+   ],
+   [
+    10502,
+    0.994971,
+    1,
+    2.0
+   ],
+   [
+    10583,
+    0.107178,
+    0,
+    384.0
+   ],
+   [
+    10602,
+    0.012782,
+    1,
+    17.39
+   ],
+   [
+    10631,
+    0.030075,
+    0,
+    1.0
+   ],
+   [
+    10895,
+    0.059045,
+    0,
+    190.0
+   ],
+   [
+    10972,
+    0.01942,
+    0,
+    71.88
+   ],
+   [
+    11071,
+    0.031459,
+    0,
+    519.17
+   ],
+   [
+    11271,
+    0.025256,
+    0,
+    19.22
+   ],
+   [
+    11449,
+    0.053472,
+    0,
+    144.5
+   ],
+   [
+    11467,
+    0.586173,
+    0,
+    1.0
+   ],
+   [
+    11547,
+    0.066879,
+    0,
+    412.67
+   ],
+   [
+    11588,
+    0.025354,
+    0,
+    112.96
+   ],
+   [
+    11609,
+    0.017989,
+    0,
+    1.0
+   ],
+   [
+    11635,
+    0.998523,
+    1,
+    50.0
+   ],
+   [
+    11637,
+    0.033498,
+    1,
+    237.26
+   ],
+   [
+    11977,
+    0.01211,
+    0,
+    20.85
+   ],
+   [
+    12354,
+    0.245651,
+    1,
+    1.0
+   ],
+   [
+    12478,
+    0.064114,
+    0,
+    278.28
+   ],
+   [
+    12523,
+    0.015497,
+    0,
+    12.99
+   ],
+   [
+    12589,
+    0.105293,
+    0,
+    10.0
+   ],
+   [
+    12739,
+    0.012839,
+    0,
+    432.95
+   ],
+   [
+    13030,
+    0.06353,
+    0,
+    37.93
+   ],
+   [
+    13035,
+    0.013653,
+    0,
+    0.01
+   ],
+   [
+    13046,
+    0.01099,
+    0,
+    126.72
+   ],
+   [
+    13098,
+    0.013917,
+    0,
+    104.86
+   ],
+   [
+    13378,
+    0.986097,
+    1,
+    9.29
+   ],
+   [
+    13569,
+    0.999482,
+    1,
+    10.7
+   ],
+   [
+    13827,
+    0.036418,
+    0,
+    4.54
+   ],
+   [
+    13958,
+    0.084883,
+    0,
+    17.9
+   ],
+   [
+    13985,
+    0.012324,
+    0,
+    89.4
+   ],
+   [
+    14532,
+    0.022767,
+    0,
+    26.96
+   ],
+   [
+    14619,
+    0.01189,
+    0,
+    502.0
+   ],
+   [
+    14834,
+    0.012091,
+    0,
+    478.0
+   ],
+   [
+    14991,
+    0.010719,
+    0,
+    265.54
+   ],
+   [
+    15100,
+    0.020139,
+    0,
+    55.0
+   ],
+   [
+    15137,
+    0.011987,
+    0,
+    2.28
+   ],
+   [
+    15140,
+    0.061347,
+    0,
+    106.88
+   ],
+   [
+    15181,
+    0.016054,
+    0,
+    177.83
+   ],
+   [
+    15195,
+    0.014872,
+    0,
+    2.35
+   ],
+   [
+    15207,
+    0.052724,
+    0,
+    7.59
+   ],
+   [
+    15270,
+    0.01502,
+    0,
+    8.7
+   ],
+   [
+    15511,
+    0.998828,
+    1,
+    0.01
+   ],
+   [
+    15663,
+    0.993111,
+    1,
+    57.73
+   ],
+   [
+    15723,
+    0.010126,
+    0,
+    179.02
+   ],
+   [
+    15815,
+    0.999344,
+    1,
+    1.0
+   ],
+   [
+    15865,
+    0.999025,
+    1,
+    1.0
+   ],
+   [
+    15870,
+    0.011801,
+    0,
+    153.25
+   ],
+   [
+    15964,
+    0.998956,
+    1,
+    1.0
+   ],
+   [
+    16016,
+    0.03797,
+    0,
+    430.58
+   ],
+   [
+    16120,
+    0.998069,
+    1,
+    1.0
+   ],
+   [
+    16194,
+    0.021365,
+    0,
+    305.99
+   ],
+   [
+    16370,
+    0.010611,
+    0,
+    47.0
+   ],
+   [
+    16446,
+    0.997653,
+    1,
+    1.0
+   ],
+   [
+    16462,
+    0.012378,
+    0,
+    2.99
+   ],
+   [
+    16953,
+    0.012619,
+    0,
+    597.65
+   ],
+   [
+    16985,
+    0.01242,
+    0,
+    49.99
+   ],
+   [
+    17457,
+    0.000166,
+    1,
+    2.47
+   ],
+   [
+    17463,
+    0.079926,
+    0,
+    356.94
+   ],
+   [
+    17665,
+    0.001678,
+    1,
+    357.95
+   ],
+   [
+    17831,
+    0.075131,
+    0,
+    1.0
+   ],
+   [
+    17882,
+    0.06323,
+    0,
+    15.13
+   ],
+   [
+    17948,
+    0.034003,
+    0,
+    0.49
+   ],
+   [
+    18344,
+    0.293159,
+    0,
+    377.0
+   ],
+   [
+    18516,
+    0.065535,
+    0,
+    600.86
+   ],
+   [
+    18764,
+    0.040308,
+    0,
+    1.0
+   ],
+   [
+    19397,
+    0.023595,
+    0,
+    8.28
+   ],
+   [
+    19453,
+    0.14753,
+    0,
+    0.0
+   ],
+   [
+    19778,
+    0.965677,
+    1,
+    247.86
+   ],
+   [
+    19805,
+    0.086792,
+    0,
+    9.65
+   ],
+   [
+    19880,
+    0.035408,
+    0,
+    7.58
+   ],
+   [
+    20100,
+    0.998598,
+    1,
+    51.37
+   ],
+   [
+    20401,
+    0.996718,
+    1,
+    0.0
+   ],
+   [
+    20684,
+    0.717479,
+    0,
+    1.0
+   ],
+   [
+    20694,
+    0.233801,
+    0,
+    358.34
+   ],
+   [
+    21074,
+    0.879815,
+    1,
+    0.76
+   ],
+   [
+    21270,
+    0.997812,
+    1,
+    1504.93
+   ],
+   [
+    21286,
+    0.103143,
+    0,
+    1.0
+   ],
+   [
+    21342,
+    8e-05,
+    1,
+    1096.99
+   ],
+   [
+    21658,
+    0.017777,
+    0,
+    1.0
+   ],
+   [
+    21708,
+    0.999206,
+    1,
+    35.0
+   ],
+   [
+    21780,
+    0.031458,
+    0,
+    606.9
+   ],
+   [
+    21929,
+    0.998463,
+    1,
+    6.74
+   ],
+   [
+    22064,
+    0.998395,
+    1,
+    0.77
+   ],
+   [
+    22253,
+    0.027283,
+    0,
+    12.31
+   ],
+   [
+    22300,
+    0.046379,
+    0,
+    261.58
+   ],
+   [
+    22674,
+    0.027125,
+    0,
+    1.0
+   ],
+   [
+    22858,
+    0.999461,
+    1,
+    0.77
+   ],
+   [
+    22961,
+    0.049918,
+    0,
+    314.28
+   ],
+   [
+    22969,
+    0.015585,
+    0,
+    7.18
+   ],
+   [
+    23231,
+    0.014503,
+    0,
+    238.64
+   ],
+   [
+    23423,
+    0.29822,
+    0,
+    302.67
+   ],
+   [
+    23458,
+    0.015365,
+    0,
+    17.04
+   ],
+   [
+    23574,
+    0.999354,
+    1,
+    0.77
+   ],
+   [
+    23730,
+    0.033996,
+    0,
+    1.0
+   ],
+   [
+    23740,
+    0.152844,
+    0,
+    1105.99
+   ],
+   [
+    23919,
+    0.013422,
+    0,
+    1.0
+   ],
+   [
+    23963,
+    0.997593,
+    1,
+    3.9
+   ],
+   [
+    23978,
+    0.004479,
+    1,
+    3.14
+   ],
+   [
+    23988,
+    0.061844,
+    1,
+    7.06
+   ],
+   [
+    24001,
+    0.997995,
+    1,
+    94.82
+   ],
+   [
+    24043,
+    0.02094,
+    0,
+    212.58
+   ],
+   [
+    24077,
+    0.01368,
+    0,
+    15.0
+   ],
+   [
+    24221,
+    0.998599,
+    1,
+    0.77
+   ],
+   [
+    24376,
+    0.014427,
+    0,
+    8.75
+   ],
+   [
+    24546,
+    0.012811,
+    0,
+    2.71
+   ],
+   [
+    24812,
+    0.09173,
+    0,
+    44.76
+   ],
+   [
+    24866,
+    0.997727,
+    1,
+    0.77
+   ],
+   [
+    24963,
+    0.053509,
+    0,
+    74.34
+   ],
+   [
+    25115,
+    0.637728,
+    0,
+    1.0
+   ],
+   [
+    25640,
+    0.022355,
+    0,
+    25.99
+   ],
+   [
+    25683,
+    0.011533,
+    0,
+    1.9
+   ],
+   [
+    26032,
+    0.038957,
+    0,
+    5.47
+   ],
+   [
+    26086,
+    0.01176,
+    0,
+    22.98
+   ],
+   [
+    26156,
+    0.037856,
+    0,
+    4.1
+   ],
+   [
+    26229,
+    0.010618,
+    0,
+    7.01
+   ],
+   [
+    26424,
+    0.000198,
+    1,
+    187.11
+   ],
+   [
+    26475,
+    0.000471,
+    1,
+    7.59
+   ],
+   [
+    26494,
+    0.044782,
+    0,
+    225.14
+   ],
+   [
+    26549,
+    0.011625,
+    0,
+    657.99
+   ],
+   [
+    26607,
+    0.015,
+    0,
+    1.0
+   ],
+   [
+    26843,
+    0.061634,
+    0,
+    2.84
+   ],
+   [
+    26947,
+    0.011167,
+    0,
+    690.0
+   ],
+   [
+    27147,
+    0.100709,
+    0,
+    11.32
+   ],
+   [
+    27477,
+    0.997002,
+    1,
+    4.97
+   ],
+   [
+    27503,
+    0.015961,
+    0,
+    231.05
+   ],
+   [
+    27506,
+    0.044692,
+    0,
+    912.0
+   ],
+   [
+    27627,
+    0.992848,
+    1,
+    0.77
+   ],
+   [
+    28017,
+    0.019444,
+    0,
+    1.0
+   ],
+   [
+    28349,
+    0.290913,
+    0,
+    4.54
+   ],
+   [
+    28621,
+    0.021193,
+    0,
+    59.02
+   ],
+   [
+    28699,
+    0.01118,
+    0,
+    12.31
+   ],
+   [
+    29051,
+    0.018326,
+    0,
+    41.47
+   ],
+   [
+    29669,
+    0.070488,
+    0,
+    610.98
+   ],
+   [
+    30082,
+    0.025528,
+    0,
+    249.51
+   ],
+   [
+    30470,
+    0.997006,
+    1,
+    296.0
+   ],
+   [
+    30583,
+    0.015632,
+    0,
+    6.48
+   ],
+   [
+    30636,
+    0.011265,
+    0,
+    360.0
+   ],
+   [
+    30799,
+    0.011946,
+    0,
+    9.99
+   ],
+   [
+    30861,
+    0.027748,
+    0,
+    1.0
+   ],
+   [
+    30914,
+    0.011111,
+    0,
+    1.0
+   ],
+   [
+    31565,
+    0.02164,
+    0,
+    6.28
+   ],
+   [
+    31716,
+    0.018472,
+    0,
+    0.77
+   ],
+   [
+    31726,
+    0.015178,
+    0,
+    7.56
+   ],
+   [
+    31948,
+    0.016412,
+    0,
+    272.0
+   ],
+   [
+    32037,
+    0.019384,
+    0,
+    49.99
+   ],
+   [
+    32105,
+    0.023984,
+    0,
+    3.78
+   ],
+   [
+    32147,
+    0.022068,
+    0,
+    5.0
+   ],
+   [
+    32497,
+    0.013818,
+    0,
+    445.6
+   ],
+   [
+    32628,
+    0.040111,
+    0,
+    1.0
+   ],
+   [
+    32903,
+    0.321017,
+    0,
+    644.79
+   ],
+   [
+    32931,
+    0.015595,
+    0,
+    7.99
+   ],
+   [
+    32953,
+    0.013686,
+    0,
+    179.7
+   ],
+   [
+    32992,
+    0.010923,
+    0,
+    533.05
+   ],
+   [
+    33118,
+    0.97344,
+    1,
+    45.51
+   ],
+   [
+    33532,
+    0.948109,
+    1,
+    4.9
+   ],
+   [
+    33852,
+    0.28205,
+    0,
+    385.03
+   ],
+   [
+    33982,
+    0.993979,
+    1,
+    156.0
+   ],
+   [
+    34294,
+    0.045094,
+    0,
+    459.26
+   ],
+   [
+    34529,
+    0.033739,
+    0,
+    1.0
+   ],
+   [
+    34585,
+    0.388974,
+    0,
+    3320.87
+   ],
+   [
+    34589,
+    0.058568,
+    0,
+    138.63
+   ],
+   [
+    34617,
+    0.998987,
+    1,
+    4.69
+   ],
+   [
+    34642,
+    0.022576,
+    0,
+    29.58
+   ],
+   [
+    34667,
+    0.013846,
+    0,
+    1714.0
+   ],
+   [
+    34711,
+    0.029642,
+    0,
+    125.0
+   ],
+   [
+    34883,
+    0.997777,
+    1,
+    0.77
+   ],
+   [
+    35005,
+    0.010314,
+    0,
+    198.53
+   ],
+   [
+    35028,
+    0.16599,
+    0,
+    451.81
+   ],
+   [
+    35135,
+    7.8e-05,
+    1,
+    1.0
+   ],
+   [
+    35329,
+    0.998891,
+    1,
+    0.77
+   ],
+   [
+    35379,
+    0.999499,
+    1,
+    127.14
+   ],
+   [
+    35410,
+    0.272437,
+    0,
+    0.77
+   ],
+   [
+    35683,
+    0.040348,
+    0,
+    0.77
+   ],
+   [
+    35830,
+    0.014713,
+    0,
+    341.36
+   ],
+   [
+    35927,
+    0.996281,
+    1,
+    0.38
+   ],
+   [
+    35961,
+    0.042476,
+    0,
+    11.37
+   ],
+   [
+    36056,
+    0.018576,
+    0,
+    5.44
+   ],
+   [
+    36081,
+    0.020103,
+    0,
+    218.83
+   ],
+   [
+    36135,
+    0.019332,
+    0,
+    15.13
+   ],
+   [
+    36360,
+    0.013382,
+    0,
+    310.97
+   ],
+   [
+    36569,
+    0.077909,
+    0,
+    131.64
+   ],
+   [
+    36602,
+    0.080813,
+    0,
+    0.77
+   ],
+   [
+    36878,
+    0.021513,
+    0,
+    38.78
+   ],
+   [
+    37333,
+    0.014062,
+    0,
+    758.58
+   ],
+   [
+    37450,
+    0.03431,
+    0,
+    15.16
+   ],
+   [
+    37718,
+    0.012668,
+    0,
+    1.0
+   ],
+   [
+    37863,
+    0.124655,
+    0,
+    1240.61
+   ],
+   [
+    38193,
+    0.020688,
+    0,
+    3.75
+   ],
+   [
+    38481,
+    0.93766,
+    0,
+    0.77
+   ],
+   [
+    38637,
+    0.988601,
+    0,
+    0.77
+   ],
+   [
+    38695,
+    0.010243,
+    0,
+    1.0
+   ],
+   [
+    39804,
+    0.953944,
+    0,
+    0.77
+   ],
+   [
+    40146,
+    0.014834,
+    0,
+    2.27
+   ],
+   [
+    40148,
+    0.023494,
+    0,
+    12.31
+   ],
+   [
+    40360,
+    0.015588,
+    0,
+    33.6
+   ],
+   [
+    40385,
+    0.949849,
+    1,
+    39.98
+   ],
+   [
+    40416,
+    0.029032,
+    0,
+    11.02
+   ],
+   [
+    40526,
+    0.011872,
+    0,
+    70.82
+   ],
+   [
+    40657,
+    0.013234,
+    0,
+    1.0
+   ],
+   [
+    40672,
+    0.07066,
+    0,
+    30.34
+   ],
+   [
+    40722,
+    0.045478,
+    0,
+    3.78
+   ],
+   [
+    40794,
+    0.284291,
+    0,
+    221.63
+   ],
+   [
+    40805,
+    0.228177,
+    0,
+    4.55
+   ],
+   [
+    40807,
+    0.054689,
+    0,
+    83.44
+   ],
+   [
+    40930,
+    0.020132,
+    0,
+    239.88
+   ],
+   [
+    41085,
+    0.029484,
+    0,
+    333.75
+   ],
+   [
+    41801,
+    0.010718,
+    0,
+    15.33
+   ],
+   [
+    42011,
+    0.017979,
+    0,
+    15.27
+   ],
+   [
+    42273,
+    0.025843,
+    0,
+    10.0
+   ],
+   [
+    42622,
+    0.071009,
+    0,
+    470.0
+   ],
+   [
+    42983,
+    0.033275,
+    0,
+    2.0
+   ],
+   [
+    43162,
+    0.016999,
+    0,
+    48.8
+   ],
+   [
+    43256,
+    0.017435,
+    0,
+    12.31
+   ],
+   [
+    43572,
+    0.280471,
+    0,
+    0.77
+   ],
+   [
+    43708,
+    0.162928,
+    0,
+    75.79
+   ],
+   [
+    43736,
+    0.053729,
+    0,
+    1.51
+   ],
+   [
+    43823,
+    0.054731,
+    0,
+    436.0
+   ],
+   [
+    43832,
+    0.061034,
+    0,
+    87.27
+   ],
+   [
+    44009,
+    0.010012,
+    0,
+    1.0
+   ],
+   [
+    44044,
+    0.024721,
+    0,
+    112.7
+   ],
+   [
+    44059,
+    0.024342,
+    0,
+    6.24
+   ],
+   [
+    44520,
+    0.060808,
+    1,
+    12.31
+   ],
+   [
+    44632,
+    0.080227,
+    0,
+    1.0
+   ],
+   [
+    44640,
+    0.020221,
+    0,
+    509.36
+   ],
+   [
+    44684,
+    0.016689,
+    0,
+    1.0
+   ],
+   [
+    44748,
+    0.024187,
+    0,
+    97.58
+   ],
+   [
+    44811,
+    0.0165,
+    0,
+    5.02
+   ],
+   [
+    44850,
+    0.010053,
+    0,
+    157.27
+   ],
+   [
+    45026,
+    0.02202,
+    0,
+    50.29
+   ],
+   [
+    45361,
+    0.036079,
+    0,
+    0.9
+   ],
+   [
+    45447,
+    0.047121,
+    0,
+    451.0
+   ],
+   [
+    46378,
+    7.8e-05,
+    1,
+    0.0
+   ],
+   [
+    46462,
+    0.934374,
+    0,
+    2.0
+   ],
+   [
+    46469,
+    0.819988,
+    1,
+    39.9
+   ],
+   [
+    46614,
+    0.016185,
+    0,
+    967.26
+   ],
+   [
+    46765,
+    0.981901,
+    0,
+    25691.16
+   ],
+   [
+    46832,
+    0.053684,
+    0,
+    0.0
+   ],
+   [
+    46950,
+    0.043164,
+    0,
+    5.11
+   ],
+   [
+    47286,
+    0.038794,
+    0,
+    0.76
+   ],
+   [
+    47408,
+    0.010161,
+    0,
+    12.31
+   ],
+   [
+    47528,
+    0.013896,
+    0,
+    8.75
+   ],
+   [
+    47884,
+    0.01356,
+    0,
+    21.37
+   ],
+   [
+    47981,
+    0.008089,
+    1,
+    634.3
+   ],
+   [
+    48050,
+    0.9618,
+    0,
+    0.77
+   ],
+   [
+    48060,
+    0.000218,
+    1,
+    19.95
+   ],
+   [
+    48119,
+    0.035234,
+    0,
+    0.77
+   ],
+   [
+    48180,
+    0.062339,
+    0,
+    9.1
+   ],
+   [
+    48401,
+    0.10254,
+    0,
+    164.09
+   ],
+   [
+    48662,
+    0.025493,
+    0,
+    12.31
+   ],
+   [
+    48846,
+    0.999586,
+    1,
+    349.08
+   ],
+   [
+    48962,
+    0.012814,
+    0,
+    404.9
+   ],
+   [
+    49110,
+    0.014213,
+    0,
+    1.0
+   ],
+   [
+    49254,
+    0.106292,
+    0,
+    219.23
+   ],
+   [
+    49378,
+    0.016019,
+    0,
+    128.36
+   ],
+   [
+    49713,
+    0.632214,
+    0,
+    1.0
+   ],
+   [
+    49748,
+    0.728425,
+    0,
+    1.99
+   ],
+   [
+    49797,
+    0.066104,
+    0,
+    9.5
+   ],
+   [
+    49853,
+    0.728425,
+    0,
+    1.99
+   ],
+   [
+    50219,
+    0.010246,
+    0,
+    27.99
+   ],
+   [
+    50968,
+    0.153184,
+    0,
+    13.91
+   ],
+   [
+    51511,
+    0.013837,
+    0,
+    614.84
+   ],
+   [
+    51715,
+    0.028848,
+    0,
+    38.8
+   ],
+   [
+    51833,
+    0.998929,
+    1,
+    390.0
+   ],
+   [
+    52110,
+    0.984668,
+    1,
+    0.76
+   ],
+   [
+    52116,
+    0.990494,
+    1,
+    77.89
+   ],
+   [
+    52152,
+    0.01031,
+    0,
+    667.55
+   ],
+   [
+    53101,
+    0.999278,
+    1,
+    245.0
+   ],
+   [
+    53332,
+    0.025413,
+    0,
+    3100.0
+   ],
+   [
+    53480,
+    0.091004,
+    0,
+    11.31
+   ],
+   [
+    53631,
+    0.000944,
+    1,
+    42.53
+   ],
+   [
+    53656,
+    0.010084,
+    0,
+    398.25
+   ],
+   [
+    53712,
+    0.024528,
+    0,
+    350.0
+   ],
+   [
+    54139,
+    0.021686,
+    0,
+    1.0
+   ],
+   [
+    54523,
+    0.168024,
+    0,
+    208.18
+   ],
+   [
+    54570,
+    0.028208,
+    0,
+    0.9
+   ],
+   [
+    54887,
+    0.010043,
+    0,
+    1.0
+   ],
+   [
+    55960,
+    0.030708,
+    0,
+    476.0
+   ],
+   [
+    56003,
+    0.061146,
+    0,
+    446.65
+   ],
+   [
+    56325,
+    0.014581,
+    0,
+    630.85
+   ],
+   [
+    56327,
+    0.019487,
+    0,
+    0.9
+   ],
+   [
+    56572,
+    0.020623,
+    0,
+    387.92
+   ],
+   [
+    56697,
+    0.02253,
+    0,
+    6.75
+   ]
+  ],
+  "point_floor": 0.01,
+  "curves": {
+   "gbm_3": {
+    "pr": [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      0.01351,
+      1.0
+     ],
+     [
+      0.02703,
+      1.0
+     ],
+     [
+      0.04054,
+      1.0
+     ],
+     [
+      0.05405,
+      1.0
+     ],
+     [
+      0.06757,
+      1.0
+     ],
+     [
+      0.08108,
+      1.0
+     ],
+     [
+      0.09459,
+      1.0
+     ],
+     [
+      0.10811,
+      1.0
+     ],
+     [
+      0.12162,
+      1.0
+     ],
+     [
+      0.13514,
+      1.0
+     ],
+     [
+      0.14865,
+      1.0
+     ],
+     [
+      0.16216,
+      1.0
+     ],
+     [
+      0.17568,
+      1.0
+     ],
+     [
+      0.18919,
+      1.0
+     ],
+     [
+      0.2027,
+      1.0
+     ],
+     [
+      0.21622,
+      1.0
+     ],
+     [
+      0.22973,
+      1.0
+     ],
+     [
+      0.24324,
+      1.0
+     ],
+     [
+      0.25676,
+      1.0
+     ],
+     [
+      0.27027,
+      1.0
+     ],
+     [
+      0.28378,
+      1.0
+     ],
+     [
+      0.2973,
+      1.0
+     ],
+     [
+      0.31081,
+      1.0
+     ],
+     [
+      0.32432,
+      1.0
+     ],
+     [
+      0.33784,
+      1.0
+     ],
+     [
+      0.35135,
+      1.0
+     ],
+     [
+      0.36486,
+      1.0
+     ],
+     [
+      0.37838,
+      1.0
+     ],
+     [
+      0.39189,
+      1.0
+     ],
+     [
+      0.40541,
+      1.0
+     ],
+     [
+      0.41892,
+      1.0
+     ],
+     [
+      0.43243,
+      1.0
+     ],
+     [
+      0.44595,
+      1.0
+     ],
+     [
+      0.45946,
+      1.0
+     ],
+     [
+      0.47297,
+      1.0
+     ],
+     [
+      0.48649,
+      1.0
+     ],
+     [
+      0.5,
+      1.0
+     ],
+     [
+      0.51351,
+      1.0
+     ],
+     [
+      0.52703,
+      1.0
+     ],
+     [
+      0.54054,
+      1.0
+     ],
+     [
+      0.55405,
+      1.0
+     ],
+     [
+      0.56757,
+      1.0
+     ],
+     [
+      0.58108,
+      1.0
+     ],
+     [
+      0.59459,
+      1.0
+     ],
+     [
+      0.60811,
+      1.0
+     ],
+     [
+      0.62162,
+      1.0
+     ],
+     [
+      0.63514,
+      0.97917
+     ],
+     [
+      0.64865,
+      0.97959
+     ],
+     [
+      0.66216,
+      0.94231
+     ],
+     [
+      0.67568,
+      0.9434
+     ],
+     [
+      0.68919,
+      0.94444
+     ],
+     [
+      0.7027,
+      0.92857
+     ],
+     [
+      0.71622,
+      0.91379
+     ],
+     [
+      0.72973,
+      0.91525
+     ],
+     [
+      0.74324,
+      0.8871
+     ],
+     [
+      0.75676,
+      0.88889
+     ],
+     [
+      0.77027,
+      0.7037
+     ],
+     [
+      0.78378,
+      0.59794
+     ],
+     [
+      0.7973,
+      0.46457
+     ],
+     [
+      0.81081,
+      0.45455
+     ],
+     [
+      0.82432,
+      0.35673
+     ],
+     [
+      0.83784,
+      0.21603
+     ],
+     [
+      0.85135,
+      0.16364
+     ],
+     [
+      0.86486,
+      0.10339
+     ],
+     [
+      0.87838,
+      0.06687
+     ],
+     [
+      0.89189,
+      0.04776
+     ],
+     [
+      0.90541,
+      0.02948
+     ],
+     [
+      0.91892,
+      0.01692
+     ],
+     [
+      0.93243,
+      0.00926
+     ],
+     [
+      0.94595,
+      0.00877
+     ],
+     [
+      0.95946,
+      0.00781
+     ],
+     [
+      0.97297,
+      0.00471
+     ],
+     [
+      0.98649,
+      0.0047
+     ],
+     [
+      1.0,
+      0.00473
+     ]
+    ],
+    "roc": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      7e-05,
+      0.68919
+     ],
+     [
+      0.00042,
+      0.77027
+     ],
+     [
+      0.00194,
+      0.82432
+     ],
+     [
+      0.00979,
+      0.86486
+     ],
+     [
+      0.01999,
+      0.87838
+     ],
+     [
+      0.02675,
+      0.89189
+     ],
+     [
+      0.03556,
+      0.89189
+     ],
+     [
+      0.0513,
+      0.90541
+     ],
+     [
+      0.06317,
+      0.90541
+     ],
+     [
+      0.08459,
+      0.91892
+     ],
+     [
+      0.10601,
+      0.91892
+     ],
+     [
+      0.11597,
+      0.91892
+     ],
+     [
+      0.12253,
+      0.91892
+     ],
+     [
+      0.13463,
+      0.93243
+     ],
+     [
+      0.14497,
+      0.94595
+     ],
+     [
+      0.15923,
+      0.94595
+     ],
+     [
+      0.17471,
+      0.95946
+     ],
+     [
+      0.17824,
+      0.95946
+     ],
+     [
+      0.18739,
+      0.95946
+     ],
+     [
+      0.19989,
+      0.95946
+     ],
+     [
+      0.21501,
+      0.95946
+     ],
+     [
+      0.2215,
+      0.95946
+     ],
+     [
+      0.22731,
+      0.95946
+     ],
+     [
+      0.24224,
+      0.95946
+     ],
+     [
+      0.24721,
+      0.95946
+     ],
+     [
+      0.25048,
+      0.95946
+     ],
+     [
+      0.25619,
+      0.95946
+     ],
+     [
+      0.26438,
+      0.95946
+     ],
+     [
+      0.27096,
+      0.97297
+     ],
+     [
+      0.27454,
+      0.98649
+     ],
+     [
+      0.27802,
+      1.0
+     ],
+     [
+      0.29069,
+      1.0
+     ],
+     [
+      0.29704,
+      1.0
+     ],
+     [
+      0.29838,
+      1.0
+     ],
+     [
+      0.29927,
+      1.0
+     ],
+     [
+      0.30075,
+      1.0
+     ],
+     [
+      0.30341,
+      1.0
+     ],
+     [
+      0.31661,
+      1.0
+     ],
+     [
+      0.31966,
+      1.0
+     ],
+     [
+      0.3222,
+      1.0
+     ],
+     [
+      0.32609,
+      1.0
+     ],
+     [
+      0.33117,
+      1.0
+     ],
+     [
+      0.33265,
+      1.0
+     ],
+     [
+      0.33445,
+      1.0
+     ],
+     [
+      0.33733,
+      1.0
+     ],
+     [
+      0.34174,
+      1.0
+     ],
+     [
+      0.34617,
+      1.0
+     ],
+     [
+      0.35187,
+      1.0
+     ],
+     [
+      0.35859,
+      1.0
+     ],
+     [
+      0.36247,
+      1.0
+     ],
+     [
+      0.36844,
+      1.0
+     ],
+     [
+      0.37262,
+      1.0
+     ],
+     [
+      0.38006,
+      1.0
+     ],
+     [
+      0.38566,
+      1.0
+     ],
+     [
+      0.38797,
+      1.0
+     ],
+     [
+      0.38963,
+      1.0
+     ],
+     [
+      0.39448,
+      1.0
+     ],
+     [
+      0.39923,
+      1.0
+     ],
+     [
+      0.40745,
+      1.0
+     ],
+     [
+      0.4099,
+      1.0
+     ],
+     [
+      0.41488,
+      1.0
+     ],
+     [
+      0.4183,
+      1.0
+     ],
+     [
+      0.42197,
+      1.0
+     ],
+     [
+      0.42414,
+      1.0
+     ],
+     [
+      0.43046,
+      1.0
+     ],
+     [
+      0.43487,
+      1.0
+     ],
+     [
+      0.44103,
+      1.0
+     ],
+     [
+      0.44601,
+      1.0
+     ],
+     [
+      0.45188,
+      1.0
+     ],
+     [
+      0.45417,
+      1.0
+     ],
+     [
+      0.4568,
+      1.0
+     ],
+     [
+      0.46485,
+      1.0
+     ],
+     [
+      0.46711,
+      1.0
+     ],
+     [
+      0.47164,
+      1.0
+     ],
+     [
+      0.47893,
+      1.0
+     ],
+     [
+      0.48299,
+      1.0
+     ],
+     [
+      0.48558,
+      1.0
+     ],
+     [
+      0.49112,
+      1.0
+     ],
+     [
+      0.49464,
+      1.0
+     ],
+     [
+      0.50296,
+      1.0
+     ],
+     [
+      0.50972,
+      1.0
+     ],
+     [
+      0.51726,
+      1.0
+     ],
+     [
+      0.52606,
+      1.0
+     ],
+     [
+      0.53668,
+      1.0
+     ],
+     [
+      0.53827,
+      1.0
+     ],
+     [
+      0.54565,
+      1.0
+     ],
+     [
+      0.54995,
+      1.0
+     ],
+     [
+      0.55565,
+      1.0
+     ],
+     [
+      0.56104,
+      1.0
+     ],
+     [
+      0.56476,
+      1.0
+     ],
+     [
+      0.5755,
+      1.0
+     ],
+     [
+      0.57796,
+      1.0
+     ],
+     [
+      0.58592,
+      1.0
+     ],
+     [
+      0.59527,
+      1.0
+     ],
+     [
+      0.60155,
+      1.0
+     ],
+     [
+      0.60481,
+      1.0
+     ],
+     [
+      0.6135,
+      1.0
+     ],
+     [
+      0.62085,
+      1.0
+     ],
+     [
+      0.62442,
+      1.0
+     ],
+     [
+      0.62807,
+      1.0
+     ],
+     [
+      0.63139,
+      1.0
+     ],
+     [
+      0.63845,
+      1.0
+     ],
+     [
+      0.64983,
+      1.0
+     ],
+     [
+      0.65733,
+      1.0
+     ],
+     [
+      0.6673,
+      1.0
+     ],
+     [
+      0.68039,
+      1.0
+     ],
+     [
+      0.68434,
+      1.0
+     ],
+     [
+      0.68821,
+      1.0
+     ],
+     [
+      0.69391,
+      1.0
+     ],
+     [
+      0.69826,
+      1.0
+     ],
+     [
+      0.69952,
+      1.0
+     ],
+     [
+      0.70488,
+      1.0
+     ],
+     [
+      0.70963,
+      1.0
+     ],
+     [
+      0.71684,
+      1.0
+     ],
+     [
+      0.7226,
+      1.0
+     ],
+     [
+      0.72544,
+      1.0
+     ],
+     [
+      0.7335,
+      1.0
+     ],
+     [
+      0.73959,
+      1.0
+     ],
+     [
+      0.74405,
+      1.0
+     ],
+     [
+      0.75146,
+      1.0
+     ],
+     [
+      0.75611,
+      1.0
+     ],
+     [
+      0.76283,
+      1.0
+     ],
+     [
+      0.76793,
+      1.0
+     ],
+     [
+      0.77153,
+      1.0
+     ],
+     [
+      0.78116,
+      1.0
+     ],
+     [
+      0.78446,
+      1.0
+     ],
+     [
+      0.79454,
+      1.0
+     ],
+     [
+      0.79768,
+      1.0
+     ],
+     [
+      0.80182,
+      1.0
+     ],
+     [
+      0.80643,
+      1.0
+     ],
+     [
+      0.81444,
+      1.0
+     ],
+     [
+      0.81758,
+      1.0
+     ],
+     [
+      0.81988,
+      1.0
+     ],
+     [
+      0.82708,
+      1.0
+     ],
+     [
+      0.83064,
+      1.0
+     ],
+     [
+      0.83299,
+      1.0
+     ],
+     [
+      0.84405,
+      1.0
+     ],
+     [
+      0.84934,
+      1.0
+     ],
+     [
+      0.85683,
+      1.0
+     ],
+     [
+      0.86201,
+      1.0
+     ],
+     [
+      0.86595,
+      1.0
+     ],
+     [
+      0.86856,
+      1.0
+     ],
+     [
+      0.87362,
+      1.0
+     ],
+     [
+      0.87726,
+      1.0
+     ],
+     [
+      0.87999,
+      1.0
+     ],
+     [
+      0.88169,
+      1.0
+     ],
+     [
+      0.88386,
+      1.0
+     ],
+     [
+      0.89141,
+      1.0
+     ],
+     [
+      0.89392,
+      1.0
+     ],
+     [
+      0.89797,
+      1.0
+     ],
+     [
+      0.90228,
+      1.0
+     ],
+     [
+      0.90441,
+      1.0
+     ],
+     [
+      0.90958,
+      1.0
+     ],
+     [
+      0.9117,
+      1.0
+     ],
+     [
+      0.91543,
+      1.0
+     ],
+     [
+      0.92014,
+      1.0
+     ],
+     [
+      0.92199,
+      1.0
+     ],
+     [
+      0.92328,
+      1.0
+     ],
+     [
+      0.92575,
+      1.0
+     ],
+     [
+      0.92744,
+      1.0
+     ],
+     [
+      0.92875,
+      1.0
+     ],
+     [
+      0.93071,
+      1.0
+     ],
+     [
+      0.93263,
+      1.0
+     ],
+     [
+      0.93491,
+      1.0
+     ],
+     [
+      0.93995,
+      1.0
+     ],
+     [
+      0.9414,
+      1.0
+     ],
+     [
+      0.94214,
+      1.0
+     ],
+     [
+      0.94622,
+      1.0
+     ],
+     [
+      0.94698,
+      1.0
+     ],
+     [
+      0.94821,
+      1.0
+     ],
+     [
+      0.95109,
+      1.0
+     ],
+     [
+      0.95262,
+      1.0
+     ],
+     [
+      0.95412,
+      1.0
+     ],
+     [
+      0.95647,
+      1.0
+     ],
+     [
+      0.95809,
+      1.0
+     ],
+     [
+      0.96217,
+      1.0
+     ],
+     [
+      0.96266,
+      1.0
+     ],
+     [
+      0.96367,
+      1.0
+     ],
+     [
+      0.96512,
+      1.0
+     ],
+     [
+      0.96702,
+      1.0
+     ],
+     [
+      0.96866,
+      1.0
+     ],
+     [
+      0.97078,
+      1.0
+     ],
+     [
+      0.97228,
+      1.0
+     ],
+     [
+      0.97383,
+      1.0
+     ],
+     [
+      0.97463,
+      1.0
+     ],
+     [
+      0.97519,
+      1.0
+     ],
+     [
+      0.97551,
+      1.0
+     ],
+     [
+      0.97692,
+      1.0
+     ],
+     [
+      0.97865,
+      1.0
+     ],
+     [
+      0.98001,
+      1.0
+     ],
+     [
+      0.98348,
+      1.0
+     ],
+     [
+      0.98707,
+      1.0
+     ],
+     [
+      0.99005,
+      1.0
+     ],
+     [
+      0.99356,
+      1.0
+     ],
+     [
+      0.99425,
+      1.0
+     ],
+     [
+      0.9955,
+      1.0
+     ],
+     [
+      0.99624,
+      1.0
+     ],
+     [
+      0.99744,
+      1.0
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ]
+   },
+   "logistic": {
+    "pr": [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      0.01351,
+      1.0
+     ],
+     [
+      0.02703,
+      1.0
+     ],
+     [
+      0.04054,
+      1.0
+     ],
+     [
+      0.05405,
+      1.0
+     ],
+     [
+      0.06757,
+      1.0
+     ],
+     [
+      0.08108,
+      1.0
+     ],
+     [
+      0.09459,
+      1.0
+     ],
+     [
+      0.10811,
+      1.0
+     ],
+     [
+      0.12162,
+      1.0
+     ],
+     [
+      0.13514,
+      1.0
+     ],
+     [
+      0.14865,
+      1.0
+     ],
+     [
+      0.16216,
+      1.0
+     ],
+     [
+      0.17568,
+      1.0
+     ],
+     [
+      0.18919,
+      1.0
+     ],
+     [
+      0.2027,
+      0.9375
+     ],
+     [
+      0.21622,
+      0.94118
+     ],
+     [
+      0.22973,
+      0.94444
+     ],
+     [
+      0.24324,
+      0.94737
+     ],
+     [
+      0.25676,
+      0.95
+     ],
+     [
+      0.27027,
+      0.95238
+     ],
+     [
+      0.28378,
+      0.95455
+     ],
+     [
+      0.2973,
+      0.95652
+     ],
+     [
+      0.31081,
+      0.95833
+     ],
+     [
+      0.32432,
+      0.96
+     ],
+     [
+      0.33784,
+      0.96154
+     ],
+     [
+      0.35135,
+      0.96296
+     ],
+     [
+      0.36486,
+      0.96429
+     ],
+     [
+      0.37838,
+      0.96552
+     ],
+     [
+      0.39189,
+      0.96667
+     ],
+     [
+      0.40541,
+      0.96774
+     ],
+     [
+      0.41892,
+      0.96875
+     ],
+     [
+      0.43243,
+      0.9697
+     ],
+     [
+      0.44595,
+      0.89189
+     ],
+     [
+      0.45946,
+      0.7907
+     ],
+     [
+      0.47297,
+      0.79545
+     ],
+     [
+      0.48649,
+      0.72
+     ],
+     [
+      0.5,
+      0.72549
+     ],
+     [
+      0.51351,
+      0.73077
+     ],
+     [
+      0.52703,
+      0.73585
+     ],
+     [
+      0.54054,
+      0.74074
+     ],
+     [
+      0.55405,
+      0.74545
+     ],
+     [
+      0.56757,
+      0.73684
+     ],
+     [
+      0.58108,
+      0.74138
+     ],
+     [
+      0.59459,
+      0.74576
+     ],
+     [
+      0.60811,
+      0.7377
+     ],
+     [
+      0.62162,
+      0.73016
+     ],
+     [
+      0.63514,
+      0.73438
+     ],
+     [
+      0.64865,
+      0.73846
+     ],
+     [
+      0.66216,
+      0.74242
+     ],
+     [
+      0.67568,
+      0.73529
+     ],
+     [
+      0.68919,
+      0.73913
+     ],
+     [
+      0.7027,
+      0.73239
+     ],
+     [
+      0.71622,
+      0.73611
+     ],
+     [
+      0.72973,
+      0.61364
+     ],
+     [
+      0.74324,
+      0.59783
+     ],
+     [
+      0.75676,
+      0.54902
+     ],
+     [
+      0.77027,
+      0.47899
+     ],
+     [
+      0.78378,
+      0.46774
+     ],
+     [
+      0.7973,
+      0.44697
+     ],
+     [
+      0.81081,
+      0.43165
+     ],
+     [
+      0.82432,
+      0.40667
+     ],
+     [
+      0.83784,
+      0.31959
+     ],
+     [
+      0.85135,
+      0.32143
+     ],
+     [
+      0.86486,
+      0.14159
+     ],
+     [
+      0.87838,
+      0.05444
+     ],
+     [
+      0.89189,
+      0.03626
+     ],
+     [
+      0.90541,
+      0.02159
+     ],
+     [
+      0.91892,
+      0.01953
+     ],
+     [
+      0.93243,
+      0.00661
+     ],
+     [
+      0.94595,
+      0.00652
+     ],
+     [
+      0.95946,
+      0.00596
+     ],
+     [
+      0.97297,
+      0.00546
+     ],
+     [
+      0.98649,
+      0.00298
+     ],
+     [
+      1.0,
+      0.00221
+     ]
+    ],
+    "roc": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.01351
+     ],
+     [
+      0.0,
+      0.18919
+     ],
+     [
+      2e-05,
+      0.18919
+     ],
+     [
+      2e-05,
+      0.43243
+     ],
+     [
+      7e-05,
+      0.43243
+     ],
+     [
+      7e-05,
+      0.44595
+     ],
+     [
+      0.00016,
+      0.44595
+     ],
+     [
+      0.00016,
+      0.47297
+     ],
+     [
+      0.00025,
+      0.47297
+     ],
+     [
+      0.00025,
+      0.55405
+     ],
+     [
+      0.00026,
+      0.55405
+     ],
+     [
+      0.00026,
+      0.59459
+     ],
+     [
+      0.00028,
+      0.59459
+     ],
+     [
+      0.00028,
+      0.60811
+     ],
+     [
+      0.0003,
+      0.60811
+     ],
+     [
+      0.0003,
+      0.66216
+     ],
+     [
+      0.00032,
+      0.66216
+     ],
+     [
+      0.00032,
+      0.68919
+     ],
+     [
+      0.00034,
+      0.68919
+     ],
+     [
+      0.00034,
+      0.71622
+     ],
+     [
+      0.0006,
+      0.71622
+     ],
+     [
+      0.0006,
+      0.72973
+     ],
+     [
+      0.00065,
+      0.72973
+     ],
+     [
+      0.00065,
+      0.74324
+     ],
+     [
+      0.00081,
+      0.74324
+     ],
+     [
+      0.00081,
+      0.75676
+     ],
+     [
+      0.00109,
+      0.75676
+     ],
+     [
+      0.00109,
+      0.77027
+     ],
+     [
+      0.00116,
+      0.77027
+     ],
+     [
+      0.00116,
+      0.78378
+     ],
+     [
+      0.00129,
+      0.78378
+     ],
+     [
+      0.00129,
+      0.7973
+     ],
+     [
+      0.00139,
+      0.7973
+     ],
+     [
+      0.00139,
+      0.81081
+     ],
+     [
+      0.00157,
+      0.81081
+     ],
+     [
+      0.00157,
+      0.82432
+     ],
+     [
+      0.00233,
+      0.82432
+     ],
+     [
+      0.00233,
+      0.83784
+     ],
+     [
+      0.00235,
+      0.83784
+     ],
+     [
+      0.00235,
+      0.85135
+     ],
+     [
+      0.00685,
+      0.85135
+     ],
+     [
+      0.00685,
+      0.86486
+     ],
+     [
+      0.01992,
+      0.86486
+     ],
+     [
+      0.01992,
+      0.87838
+     ],
+     [
+      0.03095,
+      0.87838
+     ],
+     [
+      0.03095,
+      0.89189
+     ],
+     [
+      0.05359,
+      0.89189
+     ],
+     [
+      0.05359,
+      0.90541
+     ],
+     [
+      0.06022,
+      0.90541
+     ],
+     [
+      0.06022,
+      0.91892
+     ],
+     [
+      0.18302,
+      0.91892
+     ],
+     [
+      0.18302,
+      0.93243
+     ],
+     [
+      0.18829,
+      0.93243
+     ],
+     [
+      0.18829,
+      0.94595
+     ],
+     [
+      0.2091,
+      0.94595
+     ],
+     [
+      0.2091,
+      0.95946
+     ],
+     [
+      0.23154,
+      0.95946
+     ],
+     [
+      0.23154,
+      0.97297
+     ],
+     [
+      0.43161,
+      0.97297
+     ],
+     [
+      0.43161,
+      0.98649
+     ],
+     [
+      0.59066,
+      0.98649
+     ],
+     [
+      0.59066,
+      1.0
+     ],
+     [
+      1.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  "score_histogram": [
+   {
+    "lo": -14.0,
+    "hi": -13.3,
+    "legit": 0.009087380011293054,
+    "fraud": 0.0,
+    "legit_n": 515,
+    "fraud_n": 0
+   },
+   {
+    "lo": -13.3,
+    "hi": -12.6,
+    "legit": 0.038943393562958784,
+    "fraud": 0.0,
+    "legit_n": 2207,
+    "fraud_n": 0
+   },
+   {
+    "lo": -12.6,
+    "hi": -11.9,
+    "legit": 0.08630364201016374,
+    "fraud": 0.0,
+    "legit_n": 4891,
+    "fraud_n": 0
+   },
+   {
+    "lo": -11.9,
+    "hi": -11.2,
+    "legit": 0.15409726143421795,
+    "fraud": 0.0,
+    "legit_n": 8733,
+    "fraud_n": 0
+   },
+   {
+    "lo": -11.2,
+    "hi": -10.5,
+    "legit": 0.19065852625635235,
+    "fraud": 0.0,
+    "legit_n": 10805,
+    "fraud_n": 0
+   },
+   {
+    "lo": -10.5,
+    "hi": -9.8,
+    "legit": 0.17588932806324112,
+    "fraud": 0.0,
+    "legit_n": 9968,
+    "fraud_n": 0
+   },
+   {
+    "lo": -9.8,
+    "hi": -9.100000000000001,
+    "legit": 0.1325875211744777,
+    "fraud": 0.04054054054054054,
+    "legit_n": 7514,
+    "fraud_n": 3
+   },
+   {
+    "lo": -9.100000000000001,
+    "hi": -8.4,
+    "legit": 0.08526256352343309,
+    "fraud": 0.04054054054054054,
+    "legit_n": 4832,
+    "fraud_n": 3
+   },
+   {
+    "lo": -8.4,
+    "hi": -7.7,
+    "legit": 0.055459486166007904,
+    "fraud": 0.0,
+    "legit_n": 3143,
+    "fraud_n": 0
+   },
+   {
+    "lo": -7.7,
+    "hi": -7.0,
+    "legit": 0.031444099378881984,
+    "fraud": 0.013513513513513514,
+    "legit_n": 1782,
+    "fraud_n": 1
+   },
+   {
+    "lo": -7.0,
+    "hi": -6.300000000000001,
+    "legit": 0.019039384528514964,
+    "fraud": 0.02702702702702703,
+    "legit_n": 1079,
+    "fraud_n": 2
+   },
+   {
+    "lo": -6.300000000000001,
+    "hi": -5.600000000000001,
+    "legit": 0.009687323546019198,
+    "fraud": 0.013513513513513514,
+    "legit_n": 549,
+    "fraud_n": 1
+   },
+   {
+    "lo": -5.600000000000001,
+    "hi": -4.9,
+    "legit": 0.005364201016374929,
+    "fraud": 0.013513513513513514,
+    "legit_n": 304,
+    "fraud_n": 1
+   },
+   {
+    "lo": -4.9,
+    "hi": -4.200000000000001,
+    "legit": 0.0026468097120271035,
+    "fraud": 0.02702702702702703,
+    "legit_n": 150,
+    "fraud_n": 2
+   },
+   {
+    "lo": -4.200000000000001,
+    "hi": -3.5,
+    "legit": 0.0014292772444946358,
+    "fraud": 0.0,
+    "legit_n": 81,
+    "fraud_n": 0
+   },
+   {
+    "lo": -3.5,
+    "hi": -2.8000000000000007,
+    "legit": 0.000794042913608131,
+    "fraud": 0.013513513513513514,
+    "legit_n": 45,
+    "fraud_n": 1
+   },
+   {
+    "lo": -2.8000000000000007,
+    "hi": -2.1000000000000014,
+    "legit": 0.0006175889328063241,
+    "fraud": 0.02702702702702703,
+    "legit_n": 35,
+    "fraud_n": 2
+   },
+   {
+    "lo": -2.1000000000000014,
+    "hi": -1.4000000000000004,
+    "legit": 0.00021174477696216828,
+    "fraud": 0.013513513513513514,
+    "legit_n": 12,
+    "fraud_n": 1
+   },
+   {
+    "lo": -1.4000000000000004,
+    "hi": -0.7000000000000011,
+    "legit": 0.00019409937888198756,
+    "fraud": 0.013513513513513514,
+    "legit_n": 11,
+    "fraud_n": 1
+   },
+   {
+    "lo": -0.7000000000000011,
+    "hi": 0.0,
+    "legit": 3.5290796160361375e-05,
+    "fraud": 0.0,
+    "legit_n": 2,
+    "fraud_n": 0
+   },
+   {
+    "lo": 0.0,
+    "hi": 0.6999999999999993,
+    "legit": 5.293619424054207e-05,
+    "fraud": 0.0,
+    "legit_n": 3,
+    "fraud_n": 0
+   },
+   {
+    "lo": 0.6999999999999993,
+    "hi": 1.3999999999999986,
+    "legit": 7.058159232072275e-05,
+    "fraud": 0.0,
+    "legit_n": 4,
+    "fraud_n": 0
+   },
+   {
+    "lo": 1.3999999999999986,
+    "hi": 2.099999999999998,
+    "legit": 0.0,
+    "fraud": 0.02702702702702703,
+    "legit_n": 0,
+    "fraud_n": 2
+   },
+   {
+    "lo": 2.099999999999998,
+    "hi": 2.799999999999997,
+    "legit": 3.5290796160361375e-05,
+    "fraud": 0.0,
+    "legit_n": 2,
+    "fraud_n": 0
+   },
+   {
+    "lo": 2.799999999999997,
+    "hi": 3.5,
+    "legit": 3.5290796160361375e-05,
+    "fraud": 0.06756756756756757,
+    "legit_n": 2,
+    "fraud_n": 5
+   },
+   {
+    "lo": 3.5,
+    "hi": 4.199999999999999,
+    "legit": 3.5290796160361375e-05,
+    "fraud": 0.02702702702702703,
+    "legit_n": 2,
+    "fraud_n": 2
+   },
+   {
+    "lo": 4.199999999999999,
+    "hi": 4.899999999999999,
+    "legit": 1.7645398080180688e-05,
+    "fraud": 0.02702702702702703,
+    "legit_n": 1,
+    "fraud_n": 2
+   },
+   {
+    "lo": 4.899999999999999,
+    "hi": 5.599999999999998,
+    "legit": 0.0,
+    "fraud": 0.12162162162162163,
+    "legit_n": 0,
+    "fraud_n": 9
+   },
+   {
+    "lo": 5.599999999999998,
+    "hi": 6.299999999999997,
+    "legit": 0.0,
+    "fraud": 0.14864864864864866,
+    "legit_n": 0,
+    "fraud_n": 11
+   },
+   {
+    "lo": 6.299999999999997,
+    "hi": 7.0,
+    "legit": 0.0,
+    "fraud": 0.1891891891891892,
+    "legit_n": 0,
+    "fraud_n": 14
+   },
+   {
+    "lo": 7.0,
+    "hi": 7.699999999999999,
+    "legit": 0.0,
+    "fraud": 0.13513513513513514,
+    "legit_n": 0,
+    "fraud_n": 10
+   },
+   {
+    "lo": 7.699999999999999,
+    "hi": 8.399999999999999,
+    "legit": 0.0,
+    "fraud": 0.013513513513513514,
+    "legit_n": 0,
+    "fraud_n": 1
+   },
+   {
+    "lo": 8.399999999999999,
+    "hi": 9.099999999999998,
+    "legit": 0.0,
+    "fraud": 0.0,
+    "legit_n": 0,
+    "fraud_n": 0
+   },
+   {
+    "lo": 9.099999999999998,
+    "hi": 9.799999999999997,
+    "legit": 0.0,
+    "fraud": 0.0,
+    "legit_n": 0,
+    "fraud_n": 0
+   },
+   {
+    "lo": 9.799999999999997,
+    "hi": 10.5,
+    "legit": 0.0,
+    "fraud": 0.0,
+    "legit_n": 0,
+    "fraud_n": 0
+   },
+   {
+    "lo": 10.5,
+    "hi": 11.2,
+    "legit": 0.0,
+    "fraud": 0.0,
+    "legit_n": 0,
+    "fraud_n": 0
+   },
+   {
+    "lo": 11.2,
+    "hi": 11.899999999999999,
+    "legit": 0.0,
+    "fraud": 0.0,
+    "legit_n": 0,
+    "fraud_n": 0
+   },
+   {
+    "lo": 11.899999999999999,
+    "hi": 12.599999999999998,
+    "legit": 0.0,
+    "fraud": 0.0,
+    "legit_n": 0,
+    "fraud_n": 0
+   },
+   {
+    "lo": 12.599999999999998,
+    "hi": 13.299999999999997,
+    "legit": 0.0,
+    "fraud": 0.0,
+    "legit_n": 0,
+    "fraud_n": 0
+   },
+   {
+    "lo": 13.299999999999997,
+    "hi": 14.0,
+    "legit": 0.0,
+    "fraud": 0.0,
+    "legit_n": 0,
+    "fraud_n": 0
+   }
+  ],
+  "top_alerts": [
+   {
+    "hour": 46.48277777777778,
+    "amount": 349.08,
+    "score": 0.9995856465617454,
+    "fraud": true
+   },
+   {
+    "hour": 44.69305555555555,
+    "amount": 127.14,
+    "score": 0.999498530891036,
+    "fraud": true
+   },
+   {
+    "hour": 41.9525,
+    "amount": 10.7,
+    "score": 0.9994815334555234,
+    "fraud": true
+   },
+   {
+    "hour": 43.07055555555556,
+    "amount": 0.77,
+    "score": 0.9994606488795131,
+    "fraud": true
+   },
+   {
+    "hour": 40.56166666666667,
+    "amount": 1.18,
+    "score": 0.99936159213865,
+    "fraud": true
+   },
+   {
+    "hour": 43.155277777777776,
+    "amount": 0.77,
+    "score": 0.9993539178679018,
+    "fraud": true
+   },
+   {
+    "hour": 42.23222222222222,
+    "amount": 1.0,
+    "score": 0.9993439888887224,
+    "fraud": true
+   },
+   {
+    "hour": 47.21277777777778,
+    "amount": 245.0,
+    "score": 0.999278424393871,
+    "fraud": true
+   },
+   {
+    "hour": 42.914722222222224,
+    "amount": 35.0,
+    "score": 0.9992060011917469,
+    "fraud": true
+   },
+   {
+    "hour": 41.24111111111111,
+    "amount": 0.76,
+    "score": 0.9991778572462656,
+    "fraud": true
+   },
+   {
+    "hour": 41.244166666666665,
+    "amount": 122.68,
+    "score": 0.9991386195662842,
+    "fraud": true
+   },
+   {
+    "hour": 40.65111111111111,
+    "amount": 94.82,
+    "score": 0.9990448892811161,
+    "fraud": true
+   }
+  ]
+ },
+ "explain": {
+  "sample": {
+   "frauds": 74,
+   "legit": 3000
+  },
+  "global": [
+   {
+    "feature": "V14",
+    "label": "Component V14",
+    "mean_abs_shap": 0.6957172355859566,
+    "direction": "lower is riskier",
+    "fraud_mean_shap": 4.777254724102612,
+    "legit_mean_shap": 0.1691698953323575
+   },
+   {
+    "feature": "V4",
+    "label": "Component V4",
+    "mean_abs_shap": 0.4612902053320863,
+    "direction": "higher is riskier",
+    "fraud_mean_shap": 1.8282512214487667,
+    "legit_mean_shap": -0.14031488903758835
+   },
+   {
+    "feature": "V8",
+    "label": "Component V8",
+    "mean_abs_shap": 0.39475592693154804,
+    "direction": "lower is riskier",
+    "fraud_mean_shap": -0.15880210200822437,
+    "legit_mean_shap": 0.025316011214347896
+   },
+   {
+    "feature": "hour",
+    "label": "Time of day",
+    "mean_abs_shap": 0.30239259963128573,
+    "direction": "varies by hour",
+    "fraud_mean_shap": 0.31191839077781636,
+    "legit_mean_shap": 0.29491373562833817
+   },
+   {
+    "feature": "V12",
+    "label": "Component V12",
+    "mean_abs_shap": 0.2805494107231144,
+    "direction": "lower is riskier",
+    "fraud_mean_shap": 1.4635261661229964,
+    "legit_mean_shap": -0.06028871332789809
+   },
+   {
+    "feature": "V25",
+    "label": "Component V25",
+    "mean_abs_shap": 0.26040014502587083,
+    "direction": "higher is riskier",
+    "fraud_mean_shap": -0.010761710195440432,
+    "legit_mean_shap": -0.12790827025309032
+   },
+   {
+    "feature": "V24",
+    "label": "Component V24",
+    "mean_abs_shap": 0.2588261360581733,
+    "direction": "lower is riskier",
+    "fraud_mean_shap": 0.15292387681137712,
+    "legit_mean_shap": 0.006248572611185787
+   },
+   {
+    "feature": "V1",
+    "label": "Component V1",
+    "mean_abs_shap": 0.22065209915798611,
+    "direction": "lower is riskier",
+    "fraud_mean_shap": 0.022472162165882607,
+    "legit_mean_shap": -0.09418479504409444
+   },
+   {
+    "feature": "V22",
+    "label": "Component V22",
+    "mean_abs_shap": 0.21947088481927193,
+    "direction": "higher is riskier",
+    "fraud_mean_shap": 0.047716887514705084,
+    "legit_mean_shap": 0.08547386494030111
+   },
+   {
+    "feature": "V11",
+    "label": "Component V11",
+    "mean_abs_shap": 0.20702711412877195,
+    "direction": "higher is riskier",
+    "fraud_mean_shap": 0.32923622511976797,
+    "legit_mean_shap": -0.09388948505996789
+   },
+   {
+    "feature": "V26",
+    "label": "Component V26",
+    "mean_abs_shap": 0.1710813172129513,
+    "direction": "lower is riskier",
+    "fraud_mean_shap": 0.15612066718088335,
+    "legit_mean_shap": 0.022628488251811713
+   },
+   {
+    "feature": "V3",
+    "label": "Component V3",
+    "mean_abs_shap": 0.16749267957096162,
+    "direction": "lower is riskier",
+    "fraud_mean_shap": 0.40654054715523935,
+    "legit_mean_shap": 0.09572106675404325
+   }
+  ],
+  "example": {
+   "amount": 1504.93,
+   "score": 0.9978122065861421,
+   "base_log_odds": -10.589820742178436,
+   "final_log_odds": 6.1226716265478665,
+   "contributions": [
+    {
+     "feature": "V14",
+     "label": "Component V14",
+     "value": -6.1061832734711,
+     "shap": 6.1181284749618845
+    },
+    {
+     "feature": "V4",
+     "label": "Component V4",
+     "value": 3.24681566349703,
+     "shap": 2.1111572354996064
+    },
+    {
+     "feature": "V10",
+     "label": "Component V10",
+     "value": -4.44148408070017,
+     "shap": 2.017369428450406
+    },
+    {
+     "feature": "V12",
+     "label": "Component V12",
+     "value": -3.80546898374331,
+     "shap": 1.8059819772728152
+    },
+    {
+     "feature": "V17",
+     "label": "Component V17",
+     "value": -2.08406707082134,
+     "shap": 1.607692994146816
+    },
+    {
+     "feature": "V13",
+     "label": "Component V13",
+     "value": -2.10222683492697,
+     "shap": 0.5760240447166942
+    },
+    {
+     "feature": "log_amount",
+     "label": "Amount (log)",
+     "value": 7.317165926535884,
+     "shap": 0.5038069268614354
+    }
+   ],
+   "other": 1.9723312868166438
+  }
+ },
+ "features": [
+  {
+   "key": "V1",
+   "label": "Component V1"
+  },
+  {
+   "key": "V2",
+   "label": "Component V2"
+  },
+  {
+   "key": "V3",
+   "label": "Component V3"
+  },
+  {
+   "key": "V4",
+   "label": "Component V4"
+  },
+  {
+   "key": "V5",
+   "label": "Component V5"
+  },
+  {
+   "key": "V6",
+   "label": "Component V6"
+  },
+  {
+   "key": "V7",
+   "label": "Component V7"
+  },
+  {
+   "key": "V8",
+   "label": "Component V8"
+  },
+  {
+   "key": "V9",
+   "label": "Component V9"
+  },
+  {
+   "key": "V10",
+   "label": "Component V10"
+  },
+  {
+   "key": "V11",
+   "label": "Component V11"
+  },
+  {
+   "key": "V12",
+   "label": "Component V12"
+  },
+  {
+   "key": "V13",
+   "label": "Component V13"
+  },
+  {
+   "key": "V14",
+   "label": "Component V14"
+  },
+  {
+   "key": "V15",
+   "label": "Component V15"
+  },
+  {
+   "key": "V16",
+   "label": "Component V16"
+  },
+  {
+   "key": "V17",
+   "label": "Component V17"
+  },
+  {
+   "key": "V18",
+   "label": "Component V18"
+  },
+  {
+   "key": "V19",
+   "label": "Component V19"
+  },
+  {
+   "key": "V20",
+   "label": "Component V20"
+  },
+  {
+   "key": "V21",
+   "label": "Component V21"
+  },
+  {
+   "key": "V22",
+   "label": "Component V22"
+  },
+  {
+   "key": "V23",
+   "label": "Component V23"
+  },
+  {
+   "key": "V24",
+   "label": "Component V24"
+  },
+  {
+   "key": "V25",
+   "label": "Component V25"
+  },
+  {
+   "key": "V26",
+   "label": "Component V26"
+  },
+  {
+   "key": "V27",
+   "label": "Component V27"
+  },
+  {
+   "key": "V28",
+   "label": "Component V28"
+  },
+  {
+   "key": "log_amount",
+   "label": "Amount (log)"
+  },
+  {
+   "key": "hour_sin",
+   "label": "Time of day (sin)"
+  },
+  {
+   "key": "hour_cos",
+   "label": "Time of day (cos)"
+  }
+ ],
+ "runtime_seconds": 96.1
+}
